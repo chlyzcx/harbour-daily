@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-11-29",
+  "display_date": "2026-11-29",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7240228935",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-11-29/paper/01-an-iterative-otfs-receiver-with-superimposed-pilot.md"
+    },
+    {
+      "candidate_id": "openalex--W7240248686",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-11-29/paper/02-exploring-the-coupling-patterns-between-cross-doma.md"
+    },
+    {
+      "candidate_id": "openalex--W7225645907",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-11-29/paper/03-a-novel-filtering-method-for-underwater-cooperativ.md"
+    },
+    {
+      "candidate_id": "openalex--W7240216562",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-11-29/paper/04-hydroacoustic-tutor-uma-implementação-instrucional.md"
+    },
+    {
+      "candidate_id": "openalex--W7240258631",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-11-29/paper/05-hydroacoustic-tutor-a-bloom-aligned-instructional-.md"
+    },
+    {
+      "candidate_id": "crossref--10.1080-14733315.2026.2764085",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-11-29/paper/06-acoustic-tomography-with-physics-informed-neural-n.md"
+    },
+    {
+      "candidate_id": "openalex--W7240211940",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-11-29/paper/07-software-defined-network-enabled-free-space-optica.md"
+    },
+    {
+      "candidate_id": "openalex--W7240076718",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-11-29/paper/08-statistical-dynamic-selective-feature-pyramid-netw.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7240228935",
+      "path": "docs/public/daily/2026-11-29/assets/openalex--W7240228935/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7240248686",
+      "path": "docs/public/daily/2026-11-29/assets/openalex--W7240248686/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7225645907",
+      "path": "docs/public/daily/2026-11-29/assets/openalex--W7225645907/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7240216562",
+      "path": "docs/public/daily/2026-11-29/assets/openalex--W7240216562/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7240258631",
+      "path": "docs/public/daily/2026-11-29/assets/openalex--W7240258631/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1080-14733315.2026.2764085",
+      "path": "docs/public/daily/2026-11-29/assets/crossref--10.1080-14733315.2026.2764085/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7240211940",
+      "path": "docs/public/daily/2026-11-29/assets/openalex--W7240211940/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7240076718",
+      "path": "docs/public/daily/2026-11-29/assets/openalex--W7240076718/preview.png"
+    }
+  ]
+}
