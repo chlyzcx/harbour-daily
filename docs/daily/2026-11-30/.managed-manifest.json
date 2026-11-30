@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-11-30",
+  "display_date": "2026-11-30",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7240535666",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-11-30/paper/01-amdbo-an-improved-dung-beetle-optimizer-with-globa.md"
+    },
+    {
+      "candidate_id": "openalex--W7240553709",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-11-30/paper/02-active-sonar-navigation-model-augmented-with-onboa.md"
+    },
+    {
+      "candidate_id": "openalex--W7240548230",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-11-30/paper/03-a-coherence-aware-delay-compensated-mvmd-method-fo.md"
+    },
+    {
+      "candidate_id": "openalex--W7222722296",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-11-30/paper/04-face-uie-a-frequency-aware-cnn-transformer-framewo.md"
+    },
+    {
+      "candidate_id": "openalex--W7240544242",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-11-30/paper/05-mode-conditioned-self-supervised-denoising-of-hydr.md"
+    },
+    {
+      "candidate_id": "openalex--W7222526813",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-11-30/paper/06-design-hydrodynamic-modelling-and-closed-loop-cont.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s00300-026-03575-x",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-11-30/paper/07-seasonal-presence-of-belugas-and-narwhals-in-barro.md"
+    },
+    {
+      "candidate_id": "crossref--10.1177-10775463261512990",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-11-30/paper/08-multi-dimensional-collaborative-optimization-of-un.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s42452-026-09708-5",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-11-30/paper/09-reinforcement-learning-assisted-utility-optimizati.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7240535666",
+      "path": "docs/public/daily/2026-11-30/assets/openalex--W7240535666/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7240553709",
+      "path": "docs/public/daily/2026-11-30/assets/openalex--W7240553709/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7240548230",
+      "path": "docs/public/daily/2026-11-30/assets/openalex--W7240548230/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7222722296",
+      "path": "docs/public/daily/2026-11-30/assets/openalex--W7222722296/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7240544242",
+      "path": "docs/public/daily/2026-11-30/assets/openalex--W7240544242/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7222526813",
+      "path": "docs/public/daily/2026-11-30/assets/openalex--W7222526813/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s00300-026-03575-x",
+      "path": "docs/public/daily/2026-11-30/assets/crossref--10.1007-s00300-026-03575-x/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1177-10775463261512990",
+      "path": "docs/public/daily/2026-11-30/assets/crossref--10.1177-10775463261512990/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s42452-026-09708-5",
+      "path": "docs/public/daily/2026-11-30/assets/crossref--10.1007-s42452-026-09708-5/preview.png"
+    }
+  ]
+}
