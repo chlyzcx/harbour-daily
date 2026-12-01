@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-01",
+  "display_date": "2026-12-01",
+  "articles": [
+    {
+      "candidate_id": "arxiv--2611.39440-1",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-01/paper/01-multi-spectrogram-test-time-adaptation-for-open-se.md"
+    },
+    {
+      "candidate_id": "openalex--W7223237862",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-01/paper/02-always-on-ultra-low-power-neuromorphic-pipeline-fo.md"
+    },
+    {
+      "candidate_id": "openalex--W7162528850",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-01/paper/03-humpback-whale-song-structure-and-intra-population.md"
+    },
+    {
+      "candidate_id": "openalex--W7241611006",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-01/paper/04-underwater-ultra-broadband-acoustic-metamaterials-.md"
+    },
+    {
+      "candidate_id": "openalex--W7241611393",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-01/paper/05-an-efficient-preconditioned-krylov-solver-for-the-.md"
+    },
+    {
+      "candidate_id": "openalex--W7241644818",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-01/paper/06-parametric-study-of-diaphragm-based-fibre-bragg-gr.md"
+    },
+    {
+      "candidate_id": "openalex--W7240935285",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-01/paper/07-horizontal-and-vertical-movement-patterns-of-baird.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.autcon.2026.107216",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-01/paper/08-automated-underwater-dam-damage-detection-using-so.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.jsv.2026.120101",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-01/paper/09-underwater-sound-absorption-using-rubber-enhanced-.md"
+    },
+    {
+      "candidate_id": "crossref--10.1109-jphot.2026.3746704",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-01/paper/10-multi-band-composite-receiver-of-wedge-shaped-grad.md"
+    },
+    {
+      "candidate_id": "news--5ebf4b37c9de",
+      "category": "News",
+      "rank": 11,
+      "path": "docs/daily/2026-12-01/news/11-whoi-nasa-jet-propulsion-lab-introduce-deep-ventur.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "arxiv--2611.39440-1",
+      "path": "docs/public/daily/2026-12-01/assets/arxiv--2611.39440-1/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7223237862",
+      "path": "docs/public/daily/2026-12-01/assets/openalex--W7223237862/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7162528850",
+      "path": "docs/public/daily/2026-12-01/assets/openalex--W7162528850/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7241611006",
+      "path": "docs/public/daily/2026-12-01/assets/openalex--W7241611006/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7241611393",
+      "path": "docs/public/daily/2026-12-01/assets/openalex--W7241611393/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7241644818",
+      "path": "docs/public/daily/2026-12-01/assets/openalex--W7241644818/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7240935285",
+      "path": "docs/public/daily/2026-12-01/assets/openalex--W7240935285/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.autcon.2026.107216",
+      "path": "docs/public/daily/2026-12-01/assets/crossref--10.1016-j.autcon.2026.107216/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.jsv.2026.120101",
+      "path": "docs/public/daily/2026-12-01/assets/crossref--10.1016-j.jsv.2026.120101/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1109-jphot.2026.3746704",
+      "path": "docs/public/daily/2026-12-01/assets/crossref--10.1109-jphot.2026.3746704/preview.svg"
+    },
+    {
+      "candidate_id": "news--5ebf4b37c9de",
+      "path": "docs/public/daily/2026-12-01/assets/news--5ebf4b37c9de/preview.png"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#042f2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#115e59;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#grad)"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.1">
+    <line x1="0" y1="75" x2="400" y2="75" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="0" y1="150" x2="400" y2="150" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="0" y1="225" x2="400" y2="225" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="100" y1="0" x2="100" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+  </g>
+
+  <!-- Waveform decoration (deterministic per title) -->
+  <g>
+  <polyline points="0,200.6 8,204.6 16,208.1 24,210.9 32,212.9 40,214.1 48,214.6 56,214.5 64,214.0 72,213.2 80,212.4 88,211.4 96,210.3 104,209.0 112,207.5 120,205.6 128,203.4 136,200.9 144,198.1 152,195.5 160,193.2 168,191.6 176,191.0 184,191.6 192,193.5 200,196.7 208,201.0 216,206.0 224,211.2 232,216.2 240,220.3 248,223.1 256,224.2 264,223.4 272,220.8 280,216.7 288,211.3 296,205.4 304,199.5 312,194.2 320,190.1 328,187.6 336,186.8 344,187.7 352,190.2 360,193.9 368,198.3 376,203.0 384,207.4 392,211.2 400,214.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.35"/>
+  <polyline points="0,239.4 8,235.2 16,230.1 24,224.6 32,219.0 40,214.0 48,210.2 56,208.1 64,207.9 72,209.8 80,213.7 88,219.2 96,225.9 104,233.0 112,239.9 120,245.8 128,250.4 136,253.2 144,254.1 152,253.1 160,250.6 168,247.0 176,242.7 184,238.3 192,234.1 200,230.6 208,227.8 216,225.8 224,224.5 232,223.6 240,222.9 248,222.3 256,221.5 264,220.7 272,219.8 280,219.1 288,218.8 296,219.4 304,221.0 312,223.7 320,227.6 328,232.4 336,237.9 344,243.5 352,248.7 360,252.9 368,255.5 376,256.3 384,254.9 392,251.5 400,246.4" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.22"/>
+  <polyline points="0,284.4 8,285.9 16,284.2 24,280.8 32,277.2 40,275.0 48,274.9 56,276.5 64,278.7 72,280.0 80,278.8 88,274.4 96,267.0 104,257.7 112,248.4 120,240.9 128,236.6 136,236.1 144,238.6 152,242.9 160,247.1 168,249.9 176,250.7 184,249.6 192,248.0 200,247.3 208,249.0 216,253.8 224,261.4 232,270.6 240,279.5 248,286.3 256,289.7 264,289.3 272,285.8 280,280.7 288,275.8 296,272.4 304,271.2 312,271.7 320,272.9 328,273.1 336,271.0 344,266.0 352,258.4 360,249.4 368,241.1 376,235.1 384,232.7 392,234.1 400,238.5" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.13"/>
+  </g>
+
+  <!-- Header -->
+  <text x="20" y="40" font-family="Inter, sans-serif" font-size="14" fill="#2dd4bf" font-weight="600">
+    UWA / 12-01
+  </text>
+
+  <!-- Keyword badge -->
+  <rect x="20" y="60" width="84" height="28" rx="14" fill="#2dd4bf" opacity="0.2"/>
+  <text x="30" y="79" font-family="Inter, sans-serif" font-size="13" fill="#2dd4bf" font-weight="500">
+    Research
+  </text>
+
+  <!-- Title -->
+  <foreignObject x="20" y="110" width="360" height="120">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="
+      font-family: Inter, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #e2e8f0;
+      line-height: 1.4;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+    ">
+      Multi-Band Composite Receiver of Wedge-Shaped Graded Inde...
+    </div>
+  </foreignObject>
+
+  <!-- Author -->
+  <text x="20" y="250" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">
+    Xuefeng Chen
+  </text>
+
+  <!-- Footer -->
+  <text x="20" y="275" font-family="Inter, sans-serif" font-size="11" fill="#64748b">
+    IEEE Photonics Journal
+  </text>
+
+  <!-- Score badge -->
+  <circle cx="360" cy="40" r="24" fill="#2dd4bf" opacity="0.2"/>
+  <text x="360" y="46" font-family="Inter, sans-serif" font-size="14" fill="#2dd4bf" font-weight="700" text-anchor="middle">
+    55
+  </text>
+</svg>
