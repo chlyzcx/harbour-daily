@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-02",
+  "display_date": "2026-12-02",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7241955382",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-02/paper/01-an-effective-sound-velocity-ranging-method-robust-.md"
+    },
+    {
+      "candidate_id": "arxiv--2612.01199-1",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-02/paper/02-end-to-end-acoustic-channel-shaping-with-twin-meta.md"
+    },
+    {
+      "candidate_id": "arxiv--2612.00882-1",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-02/paper/03-blind-equalization-for-underwater-acoustic-channel.md"
+    },
+    {
+      "candidate_id": "openalex--W7241996912",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-02/paper/04-regularized-uncertainty-weighted-oceanpinn-with-dy.md"
+    },
+    {
+      "candidate_id": "openalex--W7241956182",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-02/paper/05-a-firefly-based-clustering-channel-aware-routing-a.md"
+    },
+    {
+      "candidate_id": "openalex--W7241949413",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-02/paper/06-sea-surface-wind-speed-estimation-from-underwater-.md"
+    },
+    {
+      "candidate_id": "openalex--W7154504144",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-02/paper/07-multiparametric-subaqueous-dataset-for-the-south-b.md"
+    },
+    {
+      "candidate_id": "openalex--W7241971449",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-02/paper/08-automatic-target-recognition-in-conventional-side-.md"
+    },
+    {
+      "candidate_id": "openalex--W7241990839",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-02/paper/09-high-rate-long-range-256qam-underwater-acoustic-co.md"
+    },
+    {
+      "candidate_id": "openalex--W7241577936",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-02/paper/10-a-time-reversal-assisted-acoustic-vector-sensing-f.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7241955382",
+      "path": "docs/public/daily/2026-12-02/assets/openalex--W7241955382/preview.png"
+    },
+    {
+      "candidate_id": "arxiv--2612.01199-1",
+      "path": "docs/public/daily/2026-12-02/assets/arxiv--2612.01199-1/preview.png"
+    },
+    {
+      "candidate_id": "arxiv--2612.00882-1",
+      "path": "docs/public/daily/2026-12-02/assets/arxiv--2612.00882-1/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7241996912",
+      "path": "docs/public/daily/2026-12-02/assets/openalex--W7241996912/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7241956182",
+      "path": "docs/public/daily/2026-12-02/assets/openalex--W7241956182/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7241949413",
+      "path": "docs/public/daily/2026-12-02/assets/openalex--W7241949413/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7154504144",
+      "path": "docs/public/daily/2026-12-02/assets/openalex--W7154504144/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7241971449",
+      "path": "docs/public/daily/2026-12-02/assets/openalex--W7241971449/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7241990839",
+      "path": "docs/public/daily/2026-12-02/assets/openalex--W7241990839/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7241577936",
+      "path": "docs/public/daily/2026-12-02/assets/openalex--W7241577936/preview.svg"
+    }
+  ]
+}
