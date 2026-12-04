@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-04",
+  "display_date": "2026-12-04",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7242166188",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-04/paper/01-broadband-bearing-time-record-generation-from-scal.md"
+    },
+    {
+      "candidate_id": "openalex--W7242346012",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-04/paper/02-passive-acoustic-tracking-of-multiple-sperm-whales.md"
+    },
+    {
+      "candidate_id": "openalex--W7242224384",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-04/paper/03-a-physics-informed-ekf-with-cross-covariance-aware.md"
+    },
+    {
+      "candidate_id": "openalex--W7118096350",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-04/paper/04-modeling-echolocation-as-an-active-pursuit-of-info.md"
+    },
+    {
+      "candidate_id": "openalex--W7242129016",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-04/paper/05-resolving-fabricated-claim-disputes-in-marine-carg.md"
+    },
+    {
+      "candidate_id": "openalex--W7242240159",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-04/paper/06-weighted-fusion-based-doppler-scale-estimation-for.md"
+    },
+    {
+      "candidate_id": "openalex--W7242317366",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-04/paper/07-underwater-robotic-navigation-for-offshore-aquacul.md"
+    },
+    {
+      "candidate_id": "openalex--W7214720748",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-04/paper/08-body-condition-predicts-foraging-strategy-and-resp.md"
+    },
+    {
+      "candidate_id": "openalex--W7242023805",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-04/paper/09-in-air-sonar-with-machine-learned-models-a-review.md"
+    },
+    {
+      "candidate_id": "openalex--W7242107892",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-04/paper/10-deep-learning-transfer-and-multimodal-evidence-for.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7242166188",
+      "path": "docs/public/daily/2026-12-04/assets/openalex--W7242166188/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242346012",
+      "path": "docs/public/daily/2026-12-04/assets/openalex--W7242346012/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242224384",
+      "path": "docs/public/daily/2026-12-04/assets/openalex--W7242224384/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7118096350",
+      "path": "docs/public/daily/2026-12-04/assets/openalex--W7118096350/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242129016",
+      "path": "docs/public/daily/2026-12-04/assets/openalex--W7242129016/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7242240159",
+      "path": "docs/public/daily/2026-12-04/assets/openalex--W7242240159/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242317366",
+      "path": "docs/public/daily/2026-12-04/assets/openalex--W7242317366/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7214720748",
+      "path": "docs/public/daily/2026-12-04/assets/openalex--W7214720748/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7242023805",
+      "path": "docs/public/daily/2026-12-04/assets/openalex--W7242023805/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7242107892",
+      "path": "docs/public/daily/2026-12-04/assets/openalex--W7242107892/preview.png"
+    }
+  ]
+}
