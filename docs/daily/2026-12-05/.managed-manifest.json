@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-05",
+  "display_date": "2026-12-05",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7242440489",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-05/paper/01-uacil-a-large-scale-dataset-for-class-incremental-.md"
+    },
+    {
+      "candidate_id": "openalex--W7242491576",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-05/paper/02-dual-branch-metric-learning-for-active-sonar-targe.md"
+    },
+    {
+      "candidate_id": "openalex--W7242392495",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-05/paper/03-a-bs-roformer-method-for-target-detection-in-activ.md"
+    },
+    {
+      "candidate_id": "openalex--W7242346012",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-05/paper/04-passive-acoustic-tracking-of-multiple-sperm-whales.md"
+    },
+    {
+      "candidate_id": "openalex--W7242423942",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-05/paper/05-binary-whale-optimization-algorithm-for-feature-se.md"
+    },
+    {
+      "candidate_id": "openalex--W7242437723",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-05/paper/06-compact-motion-compensated-sonar-observations-and-.md"
+    },
+    {
+      "candidate_id": "openalex--W7242454811",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-05/paper/07-submarine-transient-noise-from-the-perspectives-of.md"
+    },
+    {
+      "candidate_id": "openalex--W7242510016",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-05/paper/08-diagnosing-a-persistent-class-pair-confusion-in-si.md"
+    },
+    {
+      "candidate_id": "openalex--W7242512939",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-05/paper/09-a-multi-wave-bayesian-geophysical-fusion-multi-dom.md"
+    },
+    {
+      "candidate_id": "openalex--W7242542616",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-05/paper/10-hybrid-holographic-acoustic-tweezers.md"
+    },
+    {
+      "candidate_id": "news--686173192799",
+      "category": "News",
+      "rank": 11,
+      "path": "docs/daily/2026-12-05/news/11-uk-and-norway-advance-13-ship-type-26-asw-fleet-an.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7242440489",
+      "path": "docs/public/daily/2026-12-05/assets/openalex--W7242440489/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242491576",
+      "path": "docs/public/daily/2026-12-05/assets/openalex--W7242491576/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242392495",
+      "path": "docs/public/daily/2026-12-05/assets/openalex--W7242392495/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242346012",
+      "path": "docs/public/daily/2026-12-05/assets/openalex--W7242346012/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242423942",
+      "path": "docs/public/daily/2026-12-05/assets/openalex--W7242423942/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242437723",
+      "path": "docs/public/daily/2026-12-05/assets/openalex--W7242437723/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7242454811",
+      "path": "docs/public/daily/2026-12-05/assets/openalex--W7242454811/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7242510016",
+      "path": "docs/public/daily/2026-12-05/assets/openalex--W7242510016/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7242512939",
+      "path": "docs/public/daily/2026-12-05/assets/openalex--W7242512939/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7242542616",
+      "path": "docs/public/daily/2026-12-05/assets/openalex--W7242542616/preview.png"
+    },
+    {
+      "candidate_id": "news--686173192799",
+      "path": "docs/public/daily/2026-12-05/assets/news--686173192799/preview.png"
+    }
+  ]
+}
