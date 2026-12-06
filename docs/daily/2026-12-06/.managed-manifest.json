@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-06",
+  "display_date": "2026-12-06",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7215043497",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-06/paper/01-benchmarking-emlog-calibration-for-autonomous-surf.md"
+    },
+    {
+      "candidate_id": "openalex--W7221635720",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-06/paper/02-dominant-source-identification-in-the-propagation-.md"
+    },
+    {
+      "candidate_id": "openalex--W7242573176",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-06/paper/03-binaural-model-assisted-compressed-sensing-for-low.md"
+    },
+    {
+      "candidate_id": "openalex--W7242592027",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-06/paper/04-cross-target-category-style-transfer-for-side-scan.md"
+    },
+    {
+      "candidate_id": "openalex--W7242640042",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-06/paper/05-ekf-based-leader-state-prediction-for-communicatio.md"
+    },
+    {
+      "candidate_id": "openalex--W7242641378",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-06/paper/06-adaptive-wideband-tdoa-estimation-for-underwater-a.md"
+    },
+    {
+      "candidate_id": "openalex--W7242377351",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-06/paper/07-joint-pathformation-planning-for-multiple-autonomo.md"
+    },
+    {
+      "candidate_id": "openalex--W7242438281",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-06/paper/08-adaptive-multi-sensor-integrated-navigation-algori.md"
+    },
+    {
+      "candidate_id": "openalex--W7242542616",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-06/paper/09-hybrid-holographic-acoustic-tweezers.md"
+    },
+    {
+      "candidate_id": "openalex--W7242147932",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-06/paper/10-advances-in-fish-monitoring-sensing-technologies-q.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7215043497",
+      "path": "docs/public/daily/2026-12-06/assets/openalex--W7215043497/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7221635720",
+      "path": "docs/public/daily/2026-12-06/assets/openalex--W7221635720/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7242573176",
+      "path": "docs/public/daily/2026-12-06/assets/openalex--W7242573176/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242592027",
+      "path": "docs/public/daily/2026-12-06/assets/openalex--W7242592027/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242640042",
+      "path": "docs/public/daily/2026-12-06/assets/openalex--W7242640042/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242641378",
+      "path": "docs/public/daily/2026-12-06/assets/openalex--W7242641378/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7242377351",
+      "path": "docs/public/daily/2026-12-06/assets/openalex--W7242377351/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7242438281",
+      "path": "docs/public/daily/2026-12-06/assets/openalex--W7242438281/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242542616",
+      "path": "docs/public/daily/2026-12-06/assets/openalex--W7242542616/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242147932",
+      "path": "docs/public/daily/2026-12-06/assets/openalex--W7242147932/preview.png"
+    }
+  ]
+}
