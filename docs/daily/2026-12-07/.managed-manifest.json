@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-07",
+  "display_date": "2026-12-07",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7242604650",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-07/paper/01-cyborgs-at-sea-human-and-animal-diving-physiology-.md"
+    },
+    {
+      "candidate_id": "openalex--W7242618161",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-07/paper/02-a-spacefrequency-joint-time-delay-difference-estim.md"
+    },
+    {
+      "candidate_id": "crossref--10.1111-mms.70329",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-07/paper/03-estimating-cetacean-density-from-small-vessels-eva.md"
+    },
+    {
+      "candidate_id": "crossref--10.1002-nsg.70101",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-07/paper/04-temporal-variability-of-glacier-calving-at-nordens.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s11802-026-6600-5",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-07/paper/05-automated-detection-of-the-three-dimensional-kuros.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.optlastec.2026.116138",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-07/paper/06-side-scan-sonar-object-detection-via-adaptive-freq.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.patcog.2026.114611",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-07/paper/07-multi-attribute-and-semantic-integrated-modeling-f.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.autcon.2026.107252",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-07/paper/08-discovery-and-prediction-of-tidal-reach-bridge-sco.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.dajour.2026.100750",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-07/paper/09-a-decision-analysis-framework-for-geospatial-sonar.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.oceaneng.2026.129010",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-07/paper/10-sonar2dgs-differentiable-2d-gaussian-splatting-for.md"
+    },
+    {
+      "candidate_id": "news--1f6ea57eeca3",
+      "category": "News",
+      "rank": 11,
+      "path": "docs/daily/2026-12-07/news/11-中国科学院声学研究所党委书记库卫群北京市中关村中学校长陈恒华一行来哈工程调研.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7242604650",
+      "path": "docs/public/daily/2026-12-07/assets/openalex--W7242604650/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7242618161",
+      "path": "docs/public/daily/2026-12-07/assets/openalex--W7242618161/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1111-mms.70329",
+      "path": "docs/public/daily/2026-12-07/assets/crossref--10.1111-mms.70329/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1002-nsg.70101",
+      "path": "docs/public/daily/2026-12-07/assets/crossref--10.1002-nsg.70101/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s11802-026-6600-5",
+      "path": "docs/public/daily/2026-12-07/assets/crossref--10.1007-s11802-026-6600-5/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.optlastec.2026.116138",
+      "path": "docs/public/daily/2026-12-07/assets/crossref--10.1016-j.optlastec.2026.116138/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.patcog.2026.114611",
+      "path": "docs/public/daily/2026-12-07/assets/crossref--10.1016-j.patcog.2026.114611/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.autcon.2026.107252",
+      "path": "docs/public/daily/2026-12-07/assets/crossref--10.1016-j.autcon.2026.107252/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.dajour.2026.100750",
+      "path": "docs/public/daily/2026-12-07/assets/crossref--10.1016-j.dajour.2026.100750/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.oceaneng.2026.129010",
+      "path": "docs/public/daily/2026-12-07/assets/crossref--10.1016-j.oceaneng.2026.129010/preview.png"
+    },
+    {
+      "candidate_id": "news--1f6ea57eeca3",
+      "path": "docs/public/daily/2026-12-07/assets/news--1f6ea57eeca3/preview.svg"
+    }
+  ]
+}
