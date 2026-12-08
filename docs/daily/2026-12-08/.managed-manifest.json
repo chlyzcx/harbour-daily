@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-08",
+  "display_date": "2026-12-08",
+  "articles": [
+    {
+      "candidate_id": "arxiv--2612.11612-1",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-08/paper/01-can-ocean-dynamics-unlock-near-real-time-underwate.md"
+    },
+    {
+      "candidate_id": "arxiv--2612.10556-1",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-08/paper/02-movingshipan-event-level-underwater-acoustic-datas.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-978-981-92-8786-4_23",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-08/paper/03-an-intelligent-mission-planning-method-for-an-auto.md"
+    },
+    {
+      "candidate_id": "crossref--10.1088-1361-6501-aecaee",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-08/paper/04-a-high-accuracy-and-cross-domain-underwater-acoust.md"
+    },
+    {
+      "candidate_id": "crossref--10.1364-ol.618066",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-08/paper/05-experimental-demonstration-of-coherent-underwater-.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-bdcc10120421",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-08/paper/06-design-time-validation-of-deep-learning-deployment.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse14232375",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-08/paper/07-cascaded-trajectory-tracking-of-unmanned-underwate.md"
+    },
+    {
+      "candidate_id": "crossref--10.1088-1402-4896-aecb0a",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-08/paper/08-a-review-on-acoustic-lenses-in-lensbased-sonar-sys.md"
+    },
+    {
+      "candidate_id": "crossref--10.1088-1742-6596-3353-2-022030",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-08/paper/09-sonar-image-target-segmentation-using-a-confidence.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.marenvres.2026.108599",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-08/paper/10-assessing-the-influence-of-artificial-reef-constru.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.11612-1",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2612.11612-1/preview.png"
+    },
+    {
+      "candidate_id": "arxiv--2612.10556-1",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2612.10556-1/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1007-978-981-92-8786-4_23",
+      "path": "docs/public/daily/2026-12-08/assets/crossref--10.1007-978-981-92-8786-4_23/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1088-1361-6501-aecaee",
+      "path": "docs/public/daily/2026-12-08/assets/crossref--10.1088-1361-6501-aecaee/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1364-ol.618066",
+      "path": "docs/public/daily/2026-12-08/assets/crossref--10.1364-ol.618066/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.3390-bdcc10120421",
+      "path": "docs/public/daily/2026-12-08/assets/crossref--10.3390-bdcc10120421/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse14232375",
+      "path": "docs/public/daily/2026-12-08/assets/crossref--10.3390-jmse14232375/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1088-1402-4896-aecb0a",
+      "path": "docs/public/daily/2026-12-08/assets/crossref--10.1088-1402-4896-aecb0a/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1088-1742-6596-3353-2-022030",
+      "path": "docs/public/daily/2026-12-08/assets/crossref--10.1088-1742-6596-3353-2-022030/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.marenvres.2026.108599",
+      "path": "docs/public/daily/2026-12-08/assets/crossref--10.1016-j.marenvres.2026.108599/preview.png"
+    }
+  ]
+}
