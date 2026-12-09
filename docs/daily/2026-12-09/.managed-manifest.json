@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-09",
+  "display_date": "2026-12-09",
+  "articles": [
+    {
+      "candidate_id": "arxiv--2612.13078-1",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-09/paper/01-biggergeosound-scaling-and-rethinking-bioacoustic-.md"
+    },
+    {
+      "candidate_id": "openalex--W7247566310",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-09/paper/02-cross-domain-sample-generation-for-underwater-acou.md"
+    },
+    {
+      "candidate_id": "openalex--W7247763543",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-09/paper/03-inverse-design-across-phononic-and-magnonic-metama.md"
+    },
+    {
+      "candidate_id": "openalex--W7225322868",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-09/paper/04-robust-tracking-of-multi-station-underwater-maneuv.md"
+    },
+    {
+      "candidate_id": "openalex--W7247666861",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-09/paper/05-a-resonance-compensated-sagnac-fiber-optic-sensor-.md"
+    },
+    {
+      "candidate_id": "crossref--10.3389-fphy.2026.2055728",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-09/paper/06-mechanism-and-optical-regulation-of-underwater-pho.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s00521-026-12750-4",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-09/paper/07-yolo-usw-towards-efficient-and-robust-underwater-t.md"
+    },
+    {
+      "candidate_id": "crossref--10.1186-s13638-026-02721-7",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-09/paper/08-a-link-feedback-driven-risk-adaptive-depth-based-r.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s11277-026-12270-3",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-09/paper/09-lifeaware-ipoa-gwo-a-coverageenergyreliability-opt.md"
+    },
+    {
+      "candidate_id": "crossref--10.21203-rs.3.rs-11873399-v1",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-09/paper/10-checkmate-checksum-verified-large-language-model-g.md"
+    },
+    {
+      "candidate_id": "news--4aa38674cd89",
+      "category": "News",
+      "rank": 11,
+      "path": "docs/daily/2026-12-09/news/11-哈工程召开基础学科和交叉学科突破计划水下信息技术项目2026年度工作会.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.13078-1",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.13078-1/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7247566310",
+      "path": "docs/public/daily/2026-12-09/assets/openalex--W7247566310/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7247763543",
+      "path": "docs/public/daily/2026-12-09/assets/openalex--W7247763543/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7225322868",
+      "path": "docs/public/daily/2026-12-09/assets/openalex--W7225322868/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7247666861",
+      "path": "docs/public/daily/2026-12-09/assets/openalex--W7247666861/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.3389-fphy.2026.2055728",
+      "path": "docs/public/daily/2026-12-09/assets/crossref--10.3389-fphy.2026.2055728/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s00521-026-12750-4",
+      "path": "docs/public/daily/2026-12-09/assets/crossref--10.1007-s00521-026-12750-4/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1186-s13638-026-02721-7",
+      "path": "docs/public/daily/2026-12-09/assets/crossref--10.1186-s13638-026-02721-7/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s11277-026-12270-3",
+      "path": "docs/public/daily/2026-12-09/assets/crossref--10.1007-s11277-026-12270-3/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.21203-rs.3.rs-11873399-v1",
+      "path": "docs/public/daily/2026-12-09/assets/crossref--10.21203-rs.3.rs-11873399-v1/preview.svg"
+    },
+    {
+      "candidate_id": "news--4aa38674cd89",
+      "path": "docs/public/daily/2026-12-09/assets/news--4aa38674cd89/preview.svg"
+    }
+  ]
+}
