@@ -1,0 +1,139 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-10",
+  "display_date": "2026-12-10",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7247683291",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-10/paper/01-temporal-and-spatial-patterns-of-the-underwater-so.md"
+    },
+    {
+      "candidate_id": "arxiv--2612.14492-1",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-10/paper/02-generalized-pinching-antenna-systems-for-underwate.md"
+    },
+    {
+      "candidate_id": "openalex--W7249363599",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-10/paper/03-efficient-bempe-coupling-via-direct-boundary-to-mo.md"
+    },
+    {
+      "candidate_id": "openalex--W7250005888",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-10/paper/04-an-energy-optimized-obstacle-and-void-avoidance-ro.md"
+    },
+    {
+      "candidate_id": "openalex--W7238838879",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-10/paper/05-sonaravna-nega-in-raba-travniških-sadovnjakov.md"
+    },
+    {
+      "candidate_id": "openalex--W7249927846",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-10/paper/06-giant-ice-blankets-a-journey-into-arctic-ice-sheet.md"
+    },
+    {
+      "candidate_id": "openalex--W7248761351",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-10/paper/07-from-habitat-maps-to-ecological-gradients-integrat.md"
+    },
+    {
+      "candidate_id": "openalex--W7248764150",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-10/paper/08-noise-exposure-and-hearing-resilience-in-a-frugivo.md"
+    },
+    {
+      "candidate_id": "openalex--W7248774648",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-10/paper/09-zero-shot-fault-tolerant-trajectory-tracking-and-s.md"
+    },
+    {
+      "candidate_id": "openalex--W7249965859",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-10/paper/10-learning-spatial-priors-on-unstructured-meshes-for.md"
+    },
+    {
+      "candidate_id": "news--2356bd2add76",
+      "category": "News",
+      "rank": 11,
+      "path": "docs/daily/2026-12-10/news/11-maresco-unveils-mar-01-greeces-first-domestically-.md"
+    },
+    {
+      "candidate_id": "news--1c3be646245e",
+      "category": "News",
+      "rank": 12,
+      "path": "docs/daily/2026-12-10/news/12-aselsan-scales-up-serial-production-of-kiliç-auton.md"
+    },
+    {
+      "candidate_id": "news--3fa329f2ccb3",
+      "category": "News",
+      "rank": 13,
+      "path": "docs/daily/2026-12-10/news/13-detecting-fluid-mud-and-sediment-in-harbors-and-ri.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7247683291",
+      "path": "docs/public/daily/2026-12-10/assets/openalex--W7247683291/preview.png"
+    },
+    {
+      "candidate_id": "arxiv--2612.14492-1",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.14492-1/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7249363599",
+      "path": "docs/public/daily/2026-12-10/assets/openalex--W7249363599/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7250005888",
+      "path": "docs/public/daily/2026-12-10/assets/openalex--W7250005888/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7238838879",
+      "path": "docs/public/daily/2026-12-10/assets/openalex--W7238838879/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7249927846",
+      "path": "docs/public/daily/2026-12-10/assets/openalex--W7249927846/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7248761351",
+      "path": "docs/public/daily/2026-12-10/assets/openalex--W7248761351/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7248764150",
+      "path": "docs/public/daily/2026-12-10/assets/openalex--W7248764150/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7248774648",
+      "path": "docs/public/daily/2026-12-10/assets/openalex--W7248774648/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7249965859",
+      "path": "docs/public/daily/2026-12-10/assets/openalex--W7249965859/preview.png"
+    },
+    {
+      "candidate_id": "news--2356bd2add76",
+      "path": "docs/public/daily/2026-12-10/assets/news--2356bd2add76/preview.png"
+    },
+    {
+      "candidate_id": "news--1c3be646245e",
+      "path": "docs/public/daily/2026-12-10/assets/news--1c3be646245e/preview.png"
+    },
+    {
+      "candidate_id": "news--3fa329f2ccb3",
+      "path": "docs/public/daily/2026-12-10/assets/news--3fa329f2ccb3/preview.png"
+    }
+  ]
+}
