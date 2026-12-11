@@ -1,0 +1,129 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-11",
+  "display_date": "2026-12-11",
+  "articles": [
+    {
+      "candidate_id": "s2--a275d1c39c18b41374ad73073dd397de27cdba61",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-11/paper/01-otfs-based-underwater-acoustic-communication-syste.md"
+    },
+    {
+      "candidate_id": "s2--6f27904b9e00a2a22ecd2acadae93160699498d4",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-11/paper/02-cognitive-underwater-acoustic-networking-and-targe.md"
+    },
+    {
+      "candidate_id": "s2--852d7fc1b22b8445054f45a1cf83561842d7ea1b",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-11/paper/03-energy-state-sensing-for-robust-mac-protocol-ident.md"
+    },
+    {
+      "candidate_id": "s2--fa4a6de6d355d30620f3cbe9543d5afbe665eec7",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-11/paper/04-two-step-weighted-least-squares-positioning-algori.md"
+    },
+    {
+      "candidate_id": "s2--b386600974360ad1c865b27a92537b74062f6536",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-11/paper/05-low-probability-of-detection-constrained-covert-un.md"
+    },
+    {
+      "candidate_id": "crossref--10.1360-sspma-2026-0488",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-11/paper/06-investigation-on-the-load-characteristics-of-an-un.md"
+    },
+    {
+      "candidate_id": "crossref--10.3389-fsens.2026.1865325",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-11/paper/07-toward-autonomous-low-cost-genomic-sensing-at-scal.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jimaging12120631",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-11/paper/08-navigation-supervised-contrastive-learning-for-cro.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-978-3-032-46361-6_22",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-11/paper/09-do-image-similarity-metrics-predict-the-task-relev.md"
+    },
+    {
+      "candidate_id": "crossref--10.1134-s0001433826700714",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-11/paper/10-first-results-of-searching-for-oil-spill-zones-at-.md"
+    },
+    {
+      "candidate_id": "news--0f03b0b34d56",
+      "category": "News",
+      "rank": 11,
+      "path": "docs/daily/2026-12-11/news/11-cadden-facilitates-ecosub-auv-sale-to-abyssa.md"
+    },
+    {
+      "candidate_id": "news--5e4450148ec8",
+      "category": "News",
+      "rank": 12,
+      "path": "docs/daily/2026-12-11/news/12-naval-group-pitches-2030-fdi-delivery-slot-to-belg.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "s2--a275d1c39c18b41374ad73073dd397de27cdba61",
+      "path": "docs/public/daily/2026-12-11/assets/s2--a275d1c39c18b41374ad73073dd397de27cdba61/preview.svg"
+    },
+    {
+      "candidate_id": "s2--6f27904b9e00a2a22ecd2acadae93160699498d4",
+      "path": "docs/public/daily/2026-12-11/assets/s2--6f27904b9e00a2a22ecd2acadae93160699498d4/preview.png"
+    },
+    {
+      "candidate_id": "s2--852d7fc1b22b8445054f45a1cf83561842d7ea1b",
+      "path": "docs/public/daily/2026-12-11/assets/s2--852d7fc1b22b8445054f45a1cf83561842d7ea1b/preview.svg"
+    },
+    {
+      "candidate_id": "s2--fa4a6de6d355d30620f3cbe9543d5afbe665eec7",
+      "path": "docs/public/daily/2026-12-11/assets/s2--fa4a6de6d355d30620f3cbe9543d5afbe665eec7/preview.svg"
+    },
+    {
+      "candidate_id": "s2--b386600974360ad1c865b27a92537b74062f6536",
+      "path": "docs/public/daily/2026-12-11/assets/s2--b386600974360ad1c865b27a92537b74062f6536/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1360-sspma-2026-0488",
+      "path": "docs/public/daily/2026-12-11/assets/crossref--10.1360-sspma-2026-0488/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.3389-fsens.2026.1865325",
+      "path": "docs/public/daily/2026-12-11/assets/crossref--10.3389-fsens.2026.1865325/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jimaging12120631",
+      "path": "docs/public/daily/2026-12-11/assets/crossref--10.3390-jimaging12120631/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1007-978-3-032-46361-6_22",
+      "path": "docs/public/daily/2026-12-11/assets/crossref--10.1007-978-3-032-46361-6_22/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1134-s0001433826700714",
+      "path": "docs/public/daily/2026-12-11/assets/crossref--10.1134-s0001433826700714/preview.png"
+    },
+    {
+      "candidate_id": "news--0f03b0b34d56",
+      "path": "docs/public/daily/2026-12-11/assets/news--0f03b0b34d56/preview.png"
+    },
+    {
+      "candidate_id": "news--5e4450148ec8",
+      "path": "docs/public/daily/2026-12-11/assets/news--5e4450148ec8/preview.png"
+    }
+  ]
+}
