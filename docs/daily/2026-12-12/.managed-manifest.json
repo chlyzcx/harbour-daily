@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-12",
+  "display_date": "2026-12-12",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7250353561",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-12/paper/01-spiderweb-inspired-hierarchical-hybrid-metamateria.md"
+    },
+    {
+      "candidate_id": "openalex--W7250361111",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-12/paper/02-target-tracking-in-forward-looking-sonar-for-relat.md"
+    },
+    {
+      "candidate_id": "openalex--W7250360580",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-12/paper/03-the-effectiveness-of-sensory-substitution-devices-.md"
+    },
+    {
+      "candidate_id": "openalex--W7250389460",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-12/paper/04-estimating-sediment-thickness-in-small-agricultura.md"
+    },
+    {
+      "candidate_id": "openalex--W7250204138",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-12/paper/05-intent-aware-anti-submarine-search-planning-with-v.md"
+    },
+    {
+      "candidate_id": "openalex--W7250205263",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-12/paper/06-a-predictive-difficulty-based-stratification-of-cl.md"
+    },
+    {
+      "candidate_id": "openalex--W7250213908",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-12/paper/07-gravity-geologic-bathymetry-estimates-for-the-mari.md"
+    },
+    {
+      "candidate_id": "openalex--W7250220343",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-12/paper/08-value-of-information-triggered-distributed-informa.md"
+    },
+    {
+      "candidate_id": "openalex--W7250227075",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-12/paper/09-a-multi-branch-deep-learning-framework-for-killer-.md"
+    },
+    {
+      "candidate_id": "openalex--W7250231049",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-12/paper/10-mapping-the-evolution-of-marine-fisheries-acoustic.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7250353561",
+      "path": "docs/public/daily/2026-12-12/assets/openalex--W7250353561/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7250361111",
+      "path": "docs/public/daily/2026-12-12/assets/openalex--W7250361111/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7250360580",
+      "path": "docs/public/daily/2026-12-12/assets/openalex--W7250360580/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7250389460",
+      "path": "docs/public/daily/2026-12-12/assets/openalex--W7250389460/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7250204138",
+      "path": "docs/public/daily/2026-12-12/assets/openalex--W7250204138/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7250205263",
+      "path": "docs/public/daily/2026-12-12/assets/openalex--W7250205263/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7250213908",
+      "path": "docs/public/daily/2026-12-12/assets/openalex--W7250213908/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7250220343",
+      "path": "docs/public/daily/2026-12-12/assets/openalex--W7250220343/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7250227075",
+      "path": "docs/public/daily/2026-12-12/assets/openalex--W7250227075/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7250231049",
+      "path": "docs/public/daily/2026-12-12/assets/openalex--W7250231049/preview.png"
+    }
+  ]
+}
