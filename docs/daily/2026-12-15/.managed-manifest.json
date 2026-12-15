@@ -1,0 +1,139 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-15",
+  "display_date": "2026-12-15",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7214644445",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-15/paper/01-multi-parameter-tracking-of-a-moving-source-with-t.md"
+    },
+    {
+      "candidate_id": "openalex--W7250866948",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-15/paper/02-evidence-for-temporally-coordinated-click-producti.md"
+    },
+    {
+      "candidate_id": "openalex--W7221515178",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-15/paper/03-ai-enabled-autonomous-area-keeping-for-underwater-.md"
+    },
+    {
+      "candidate_id": "openalex--W7251720058",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-15/paper/04-influence-of-the-parameters-of-elastic-layers-and-.md"
+    },
+    {
+      "candidate_id": "openalex--W7251960637",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-15/paper/05-exploratory-topic-modelling-of-marine-science-lite.md"
+    },
+    {
+      "candidate_id": "openalex--W7252060689",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-15/paper/06-a-study-on-typical-acoustic-noise-reduction-struct.md"
+    },
+    {
+      "candidate_id": "crossref--10.1002-adma.76080",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-15/paper/07-acoustic-color-holography-with-rgbencoded-visualiz.md"
+    },
+    {
+      "candidate_id": "crossref--10.5772-acrt.20250186",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-15/paper/08-design-control-and-implementation-of-an-artificial.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s44295-026-00128-0",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-15/paper/09-cswt-count-channel-selective-wavelet-transform-for.md"
+    },
+    {
+      "candidate_id": "crossref--10.1038-s41597-026-09077-z",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-15/paper/10-an-ais-auto-labeled-vessel-type-underwater-acousti.md"
+    },
+    {
+      "candidate_id": "news--09b7eef280e6",
+      "category": "News",
+      "rank": 11,
+      "path": "docs/daily/2026-12-15/news/11-teledyne-marine-opens-plymouth-vehicles-support-ce.md"
+    },
+    {
+      "candidate_id": "news--cb0e620f1e59",
+      "category": "News",
+      "rank": 12,
+      "path": "docs/daily/2026-12-15/news/12-sonardyne-gnss-a-technology-tracks-sideways-motion.md"
+    },
+    {
+      "candidate_id": "news--34ec3650e7ef",
+      "category": "News",
+      "rank": 13,
+      "path": "docs/daily/2026-12-15/news/13-the-curious-robot.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7214644445",
+      "path": "docs/public/daily/2026-12-15/assets/openalex--W7214644445/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7250866948",
+      "path": "docs/public/daily/2026-12-15/assets/openalex--W7250866948/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7221515178",
+      "path": "docs/public/daily/2026-12-15/assets/openalex--W7221515178/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7251720058",
+      "path": "docs/public/daily/2026-12-15/assets/openalex--W7251720058/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7251960637",
+      "path": "docs/public/daily/2026-12-15/assets/openalex--W7251960637/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252060689",
+      "path": "docs/public/daily/2026-12-15/assets/openalex--W7252060689/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1002-adma.76080",
+      "path": "docs/public/daily/2026-12-15/assets/crossref--10.1002-adma.76080/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.5772-acrt.20250186",
+      "path": "docs/public/daily/2026-12-15/assets/crossref--10.5772-acrt.20250186/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s44295-026-00128-0",
+      "path": "docs/public/daily/2026-12-15/assets/crossref--10.1007-s44295-026-00128-0/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1038-s41597-026-09077-z",
+      "path": "docs/public/daily/2026-12-15/assets/crossref--10.1038-s41597-026-09077-z/preview.png"
+    },
+    {
+      "candidate_id": "news--09b7eef280e6",
+      "path": "docs/public/daily/2026-12-15/assets/news--09b7eef280e6/preview.png"
+    },
+    {
+      "candidate_id": "news--cb0e620f1e59",
+      "path": "docs/public/daily/2026-12-15/assets/news--cb0e620f1e59/preview.png"
+    },
+    {
+      "candidate_id": "news--34ec3650e7ef",
+      "path": "docs/public/daily/2026-12-15/assets/news--34ec3650e7ef/preview.png"
+    }
+  ]
+}
