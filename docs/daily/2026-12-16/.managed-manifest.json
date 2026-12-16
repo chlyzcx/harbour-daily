@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-16",
+  "display_date": "2026-12-16",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7214926918",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-16/paper/01-rasm-net-rangeazimuth-structure-aware-modeling-for.md"
+    },
+    {
+      "candidate_id": "arxiv--2612.19114-1",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-16/paper/02-domain-as-a-service-in-self-evolving-ocean-acousti.md"
+    },
+    {
+      "candidate_id": "openalex--W7252418238",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-16/paper/03-a-shadow-geometric-deformable-attention-detector-f.md"
+    },
+    {
+      "candidate_id": "openalex--W7252434891",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-16/paper/04-daacsa-net-detection-aware-augmentation-and-lightw.md"
+    },
+    {
+      "candidate_id": "openalex--W7252495876",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-16/paper/05-delay-doppler-aware-latent-flow-matching-for-time-.md"
+    },
+    {
+      "candidate_id": "openalex--W7251779852",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-16/paper/06-acoustic-detection-of-penaeus-vannamei-feeding-act.md"
+    },
+    {
+      "candidate_id": "openalex--W7251800506",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-16/paper/07-flag-state-obligations-for-the-protection-of-marin.md"
+    },
+    {
+      "candidate_id": "openalex--W7252437603",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-16/paper/08-from-fuzzy-logic-to-intelligent-autonomy-a-critica.md"
+    },
+    {
+      "candidate_id": "crossref--10.61608-9783775764582-15",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-16/paper/09-our-submerging-ears-reconnecting-to-the-ocean-thro.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse14242449",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-16/paper/10-joint-feature-fusion-for-passive-underwater-acoust.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7214926918",
+      "path": "docs/public/daily/2026-12-16/assets/openalex--W7214926918/preview.png"
+    },
+    {
+      "candidate_id": "arxiv--2612.19114-1",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.19114-1/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252418238",
+      "path": "docs/public/daily/2026-12-16/assets/openalex--W7252418238/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252434891",
+      "path": "docs/public/daily/2026-12-16/assets/openalex--W7252434891/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252495876",
+      "path": "docs/public/daily/2026-12-16/assets/openalex--W7252495876/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7251779852",
+      "path": "docs/public/daily/2026-12-16/assets/openalex--W7251779852/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7251800506",
+      "path": "docs/public/daily/2026-12-16/assets/openalex--W7251800506/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252437603",
+      "path": "docs/public/daily/2026-12-16/assets/openalex--W7252437603/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.61608-9783775764582-15",
+      "path": "docs/public/daily/2026-12-16/assets/crossref--10.61608-9783775764582-15/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse14242449",
+      "path": "docs/public/daily/2026-12-16/assets/crossref--10.3390-jmse14242449/preview.png"
+    }
+  ]
+}
