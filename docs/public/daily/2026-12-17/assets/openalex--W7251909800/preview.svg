@@ -1,0 +1,72 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#042f2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#115e59;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#grad)"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.1">
+    <line x1="0" y1="75" x2="400" y2="75" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="0" y1="150" x2="400" y2="150" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="0" y1="225" x2="400" y2="225" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="100" y1="0" x2="100" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+  </g>
+
+  <!-- Waveform decoration (deterministic per title) -->
+  <g>
+  <polyline points="0,214.8 8,212.7 16,210.8 24,209.4 32,208.4 40,207.6 48,207.0 56,206.2 64,205.2 72,203.6 80,201.5 88,198.9 96,196.0 104,193.0 112,190.4 120,188.5 128,187.6 136,188.0 144,189.7 152,192.7 160,196.8 168,201.7 176,206.8 184,211.7 192,216.0 200,219.4 208,221.4 216,222.1 224,221.6 232,220.0 240,217.6 248,214.8 256,212.0 264,209.4 272,207.3 280,205.7 288,204.5 296,203.8 304,203.1 312,202.3 320,201.3 328,199.8 336,198.0 344,195.8 352,193.5 360,191.5 368,190.0 376,189.3 384,189.8 392,191.4 400,194.4" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.35"/>
+  <polyline points="0,214.2 8,216.1 16,219.3 24,223.8 32,229.3 40,235.2 48,241.1 56,246.3 64,250.5 72,253.3 80,254.5 88,254.2 96,252.5 104,249.9 112,246.7 120,243.4 128,240.5 136,238.1 144,236.5 152,235.5 160,235.1 168,234.8 176,234.4 184,233.5 192,231.9 200,229.4 208,226.0 216,222.1 224,217.8 232,213.8 240,210.5 248,208.3 256,207.5 264,208.4 272,210.9 280,214.9 288,219.9 296,225.5 304,231.1 312,236.2 320,240.4 328,243.5 336,245.3 344,246.0 352,245.7 360,244.9 368,243.9 376,243.1 384,242.8 392,243.0 400,243.8" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.22"/>
+  <polyline points="0,253.1 8,250.7 16,251.0 24,253.0 32,255.1 40,255.6 48,253.7 56,249.2 64,243.0 72,236.9 80,232.6 88,231.2 96,233.3 104,238.3 112,244.6 120,250.5 128,254.5 136,255.9 144,254.9 152,252.7 160,250.9 168,251.2 176,254.3 184,260.4 192,268.2 200,276.1 208,282.4 216,285.8 224,285.9 232,283.4 240,279.6 248,276.4 256,275.1 264,276.4 272,279.7 280,284.0 288,287.4 296,288.4 304,286.1 312,280.7 320,273.2 328,265.4 336,259.0 344,255.1 352,254.2 360,255.5 368,257.6 376,258.8 384,257.7 392,253.9 400,247.9" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.13"/>
+  </g>
+
+  <!-- Header -->
+  <text x="20" y="40" font-family="Inter, sans-serif" font-size="14" fill="#2dd4bf" font-weight="600">
+    UWA / 12-17
+  </text>
+
+  <!-- Keyword badge -->
+  <rect x="20" y="60" width="84" height="28" rx="14" fill="#2dd4bf" opacity="0.2"/>
+  <text x="30" y="79" font-family="Inter, sans-serif" font-size="13" fill="#2dd4bf" font-weight="500">
+    Research
+  </text>
+
+  <!-- Title -->
+  <foreignObject x="20" y="110" width="360" height="120">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="
+      font-family: Inter, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #e2e8f0;
+      line-height: 1.4;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+    ">
+      Broadband unidirectional acoustic cloaking based on multi...
+    </div>
+  </foreignObject>
+
+  <!-- Author -->
+  <text x="20" y="250" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">
+    Jingjing Liu
+  </text>
+
+  <!-- Footer -->
+  <text x="20" y="275" font-family="Inter, sans-serif" font-size="11" fill="#64748b">
+    Europhysics Letters (EPL)
+  </text>
+
+  <!-- Score badge -->
+  <circle cx="360" cy="40" r="24" fill="#2dd4bf" opacity="0.2"/>
+  <text x="360" y="46" font-family="Inter, sans-serif" font-size="14" fill="#2dd4bf" font-weight="700" text-anchor="middle">
+    51
+  </text>
+</svg>

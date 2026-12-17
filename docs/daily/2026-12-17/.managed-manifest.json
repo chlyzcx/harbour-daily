@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-17",
+  "display_date": "2026-12-17",
+  "articles": [
+    {
+      "candidate_id": "crossref--10.1002-wsb.70080",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-17/paper/01-testing-the-targeted-acoustic-startle-technology-t.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse14242457",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-17/paper/02-wideband-direction-of-arrival-estimation-and-sourc.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-biomimetics11120925",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-17/paper/03-drag-reduction-mechanisms-of-finite-coverage-rible.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse14242453",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-17/paper/04-an-active-sonar-target-detection-method-based-on-m.md"
+    },
+    {
+      "candidate_id": "crossref--10.1117-12.3139373",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-17/paper/05-a-lightweight-yolo11n-framework-for-multiclass-obj.md"
+    },
+    {
+      "candidate_id": "crossref--10.22541-essoar.15014120-v1",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-17/paper/06-low-cost-coastal-oceanography-at-an-urban-waterfro.md"
+    },
+    {
+      "candidate_id": "openalex--W7251909800",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-17/paper/07-broadband-unidirectional-acoustic-cloaking-based-o.md"
+    },
+    {
+      "candidate_id": "news--dcf327ef4ef2",
+      "category": "News",
+      "rank": 8,
+      "path": "docs/daily/2026-12-17/news/08-auvs-are-boldly-going-where-researchers-cant.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "crossref--10.1002-wsb.70080",
+      "path": "docs/public/daily/2026-12-17/assets/crossref--10.1002-wsb.70080/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse14242457",
+      "path": "docs/public/daily/2026-12-17/assets/crossref--10.3390-jmse14242457/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.3390-biomimetics11120925",
+      "path": "docs/public/daily/2026-12-17/assets/crossref--10.3390-biomimetics11120925/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse14242453",
+      "path": "docs/public/daily/2026-12-17/assets/crossref--10.3390-jmse14242453/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1117-12.3139373",
+      "path": "docs/public/daily/2026-12-17/assets/crossref--10.1117-12.3139373/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.22541-essoar.15014120-v1",
+      "path": "docs/public/daily/2026-12-17/assets/crossref--10.22541-essoar.15014120-v1/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7251909800",
+      "path": "docs/public/daily/2026-12-17/assets/openalex--W7251909800/preview.svg"
+    },
+    {
+      "candidate_id": "news--dcf327ef4ef2",
+      "path": "docs/public/daily/2026-12-17/assets/news--dcf327ef4ef2/preview.png"
+    }
+  ]
+}
