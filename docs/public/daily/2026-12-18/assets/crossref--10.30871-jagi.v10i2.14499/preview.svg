@@ -1,0 +1,72 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#042f2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#115e59;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#grad)"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.1">
+    <line x1="0" y1="75" x2="400" y2="75" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="0" y1="150" x2="400" y2="150" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="0" y1="225" x2="400" y2="225" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="100" y1="0" x2="100" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+  </g>
+
+  <!-- Waveform decoration (deterministic per title) -->
+  <g>
+  <polyline points="0,203.1 8,208.8 16,214.6 24,219.4 32,222.2 40,222.6 48,220.9 56,217.8 64,214.6 72,212.1 80,210.9 88,211.1 96,211.8 104,212.2 112,211.4 120,208.7 128,204.2 136,198.6 144,193.1 152,188.7 160,186.5 168,186.8 176,189.2 184,192.8 192,196.5 200,199.3 208,200.7 216,200.8 224,200.3 232,200.1 240,201.2 248,204.0 256,208.4 264,213.7 272,218.9 280,222.7 288,224.2 296,223.3 304,220.3 312,216.2 320,212.1 328,208.9 336,207.3 344,207.0 352,207.4 360,207.5 368,206.4 376,203.6 384,199.3 392,194.2 400,189.5" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.35"/>
+  <polyline points="0,215.3 8,217.5 16,219.9 24,221.3 32,220.9 40,218.6 48,215.5 56,212.6 64,211.5 72,213.0 80,217.3 88,223.7 96,231.0 104,237.5 112,242.1 120,244.1 128,243.9 136,242.3 144,240.8 152,240.5 160,242.1 168,245.5 176,249.8 184,253.6 192,255.5 200,254.7 208,250.9 216,245.0 224,238.2 232,232.0 240,227.8 248,225.8 256,225.9 264,227.1 272,227.9 280,227.3 288,224.6 296,220.1 304,214.8 312,210.1 320,207.3 328,207.3 336,210.3 344,215.5 352,221.6 360,227.0 368,230.7 376,232.2 384,231.9 392,230.9 400,230.4" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.22"/>
+  <polyline points="0,282.5 8,287.5 16,290.8 24,291.1 32,288.1 40,282.2 48,274.9 56,268.0 64,263.1 72,260.9 80,261.3 88,263.1 96,264.8 104,264.7 112,261.8 120,256.3 128,249.1 136,241.7 144,236.1 152,233.4 160,234.1 168,237.6 176,242.5 184,246.9 192,249.6 200,249.7 208,247.5 216,244.3 224,241.8 232,241.5 240,244.4 248,250.3 256,258.1 264,266.3 272,273.0 280,277.0 288,277.8 296,276.2 304,273.6 312,271.7 320,271.8 328,274.5 336,279.4 344,285.1 352,289.9 360,292.3 368,291.3 376,287.0 384,280.6 392,273.7 400,268.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.13"/>
+  </g>
+
+  <!-- Header -->
+  <text x="20" y="40" font-family="Inter, sans-serif" font-size="14" fill="#2dd4bf" font-weight="600">
+    UWA / 12-18
+  </text>
+
+  <!-- Keyword badge -->
+  <rect x="20" y="60" width="84" height="28" rx="14" fill="#2dd4bf" opacity="0.2"/>
+  <text x="30" y="79" font-family="Inter, sans-serif" font-size="13" fill="#2dd4bf" font-weight="500">
+    Research
+  </text>
+
+  <!-- Title -->
+  <foreignObject x="20" y="110" width="360" height="120">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="
+      font-family: Inter, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #e2e8f0;
+      line-height: 1.4;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+    ">
+      Analysis of Acoustic Signals from Underwater Pipelines Us...
+    </div>
+  </foreignObject>
+
+  <!-- Author -->
+  <text x="20" y="250" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">
+    Salsabila Diniari Wijaya
+  </text>
+
+  <!-- Footer -->
+  <text x="20" y="275" font-family="Inter, sans-serif" font-size="11" fill="#64748b">
+    Journal of Applied Geospatial Information
+  </text>
+
+  <!-- Score badge -->
+  <circle cx="360" cy="40" r="24" fill="#2dd4bf" opacity="0.2"/>
+  <text x="360" y="46" font-family="Inter, sans-serif" font-size="14" fill="#2dd4bf" font-weight="700" text-anchor="middle">
+    55
+  </text>
+</svg>

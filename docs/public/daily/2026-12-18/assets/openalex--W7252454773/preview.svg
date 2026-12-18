@@ -1,0 +1,72 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#052e16;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#166534;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#grad)"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.1">
+    <line x1="0" y1="75" x2="400" y2="75" stroke="#4ade80" stroke-width="1"/>
+    <line x1="0" y1="150" x2="400" y2="150" stroke="#4ade80" stroke-width="1"/>
+    <line x1="0" y1="225" x2="400" y2="225" stroke="#4ade80" stroke-width="1"/>
+    <line x1="100" y1="0" x2="100" y2="300" stroke="#4ade80" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="300" stroke="#4ade80" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="300" stroke="#4ade80" stroke-width="1"/>
+  </g>
+
+  <!-- Waveform decoration (deterministic per title) -->
+  <g>
+  <polyline points="0,212.5 8,212.1 16,209.8 24,205.8 32,200.7 40,195.7 48,191.9 56,190.0 64,190.2 72,191.9 80,194.3 88,196.1 96,196.7 104,195.6 112,193.2 120,190.5 128,188.4 136,188.0 144,189.8 152,193.4 160,198.2 168,203.1 176,207.0 184,209.2 192,209.5 200,208.5 208,207.2 216,206.7 224,207.6 232,210.3 240,214.4 248,218.7 256,222.3 264,224.2 272,223.9 280,221.7 288,218.2 296,214.6 304,211.9 312,210.9 320,211.4 328,212.9 336,214.4 344,214.8 352,213.5 360,210.2 368,205.4 376,200.1 384,195.5 392,192.6 400,191.6" fill="none" stroke="#4ade80" stroke-width="1.5" opacity="0.35"/>
+  <polyline points="0,245.9 8,250.8 16,252.4 24,251.1 32,247.8 40,243.9 48,240.7 56,238.7 64,237.9 72,237.6 80,236.6 88,234.0 96,229.4 104,223.1 112,216.4 120,210.7 128,207.5 136,207.9 144,212.0 152,218.9 160,227.3 168,235.3 176,241.5 184,245.2 192,246.2 200,245.4 208,243.9 216,242.9 224,243.0 232,244.0 240,245.3 248,245.6 256,243.8 264,239.4 272,232.6 280,224.3 288,216.3 296,210.2 304,207.3 312,208.1 320,212.3 328,218.6 336,225.5 344,231.4 352,235.5 360,237.7 368,238.3 376,238.6 384,239.6 392,241.7 400,245.1" fill="none" stroke="#4ade80" stroke-width="1.5" opacity="0.22"/>
+  <polyline points="0,250.9 8,248.6 16,244.7 24,240.6 32,237.7 40,237.6 48,241.3 56,248.6 64,258.4 72,268.7 80,277.6 88,283.5 96,285.7 104,284.5 112,281.2 120,277.4 128,274.6 136,273.6 144,274.1 152,275.1 160,275.3 168,273.1 176,267.9 184,260.0 192,250.6 200,241.6 208,234.9 216,232.0 224,233.2 232,238.0 240,244.9 248,252.1 256,257.9 264,261.4 272,262.8 280,263.0 288,263.5 296,265.5 304,269.6 312,275.8 320,282.6 328,288.4 336,291.5 344,290.6 352,285.6 360,277.4 368,267.7 376,258.6 384,251.6 392,247.8 400,246.8" fill="none" stroke="#4ade80" stroke-width="1.5" opacity="0.13"/>
+  </g>
+
+  <!-- Header -->
+  <text x="20" y="40" font-family="Inter, sans-serif" font-size="14" fill="#4ade80" font-weight="600">
+    UWA / 12-18
+  </text>
+
+  <!-- Keyword badge -->
+  <rect x="20" y="60" width="132" height="28" rx="14" fill="#4ade80" opacity="0.2"/>
+  <text x="30" y="79" font-family="Inter, sans-serif" font-size="13" fill="#4ade80" font-weight="500">
+    neural network
+  </text>
+
+  <!-- Title -->
+  <foreignObject x="20" y="110" width="360" height="120">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="
+      font-family: Inter, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #e2e8f0;
+      line-height: 1.4;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+    ">
+      A Dual-Layer Electric-Field Measurement Array for Resolvi...
+    </div>
+  </foreignObject>
+
+  <!-- Author -->
+  <text x="20" y="250" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">
+    Yang Chen
+  </text>
+
+  <!-- Footer -->
+  <text x="20" y="275" font-family="Inter, sans-serif" font-size="11" fill="#64748b">
+    Engineering Research Express
+  </text>
+
+  <!-- Score badge -->
+  <circle cx="360" cy="40" r="24" fill="#4ade80" opacity="0.2"/>
+  <text x="360" y="46" font-family="Inter, sans-serif" font-size="14" fill="#4ade80" font-weight="700" text-anchor="middle">
+    64
+  </text>
+</svg>

@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-18",
+  "display_date": "2026-12-18",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7252632344",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-18/paper/01-pgfdet-native-polar-domain-geometric-fusion-for-un.md"
+    },
+    {
+      "candidate_id": "openalex--W7252454773",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-18/paper/02-a-dual-layer-electric-field-measurement-array-for-.md"
+    },
+    {
+      "candidate_id": "openalex--W7252495876",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-18/paper/03-delay-doppler-aware-latent-flow-matching-for-time-.md"
+    },
+    {
+      "candidate_id": "openalex--W7252632595",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-18/paper/04-single-hydrophone-multi-vessel-tdoa-estimation-usi.md"
+    },
+    {
+      "candidate_id": "openalex--W7222896536",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-18/paper/05-passive-acoustic-tracking-of-a-unmanned-underwater.md"
+    },
+    {
+      "candidate_id": "openalex--W7252391577",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-18/paper/06-análisis-estático-comparativo-de-servidores-model-.md"
+    },
+    {
+      "candidate_id": "openalex--W7252490265",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-18/paper/07-numerical-investigation-of-hydrodynamic-force-and-.md"
+    },
+    {
+      "candidate_id": "openalex--W7252549133",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-18/paper/08-þjáður-og-lúinn-ligg-eg-hér-bólusálmur-guðmundar-e.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s44295-026-00126-2",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-18/paper/09-ulice-net-a-unified-low-light-illumination-and-col.md"
+    },
+    {
+      "candidate_id": "crossref--10.30871-jagi.v10i2.14499",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-18/paper/10-analysis-of-acoustic-signals-from-underwater-pipel.md"
+    },
+    {
+      "candidate_id": "news--7649f96aa543",
+      "category": "News",
+      "rank": 11,
+      "path": "docs/daily/2026-12-18/news/11-tim-eyles-appointed-as-new-managing-director-at-so.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7252632344",
+      "path": "docs/public/daily/2026-12-18/assets/openalex--W7252632344/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252454773",
+      "path": "docs/public/daily/2026-12-18/assets/openalex--W7252454773/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7252495876",
+      "path": "docs/public/daily/2026-12-18/assets/openalex--W7252495876/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252632595",
+      "path": "docs/public/daily/2026-12-18/assets/openalex--W7252632595/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7222896536",
+      "path": "docs/public/daily/2026-12-18/assets/openalex--W7222896536/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252391577",
+      "path": "docs/public/daily/2026-12-18/assets/openalex--W7252391577/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7252490265",
+      "path": "docs/public/daily/2026-12-18/assets/openalex--W7252490265/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252549133",
+      "path": "docs/public/daily/2026-12-18/assets/openalex--W7252549133/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s44295-026-00126-2",
+      "path": "docs/public/daily/2026-12-18/assets/crossref--10.1007-s44295-026-00126-2/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.30871-jagi.v10i2.14499",
+      "path": "docs/public/daily/2026-12-18/assets/crossref--10.30871-jagi.v10i2.14499/preview.svg"
+    },
+    {
+      "candidate_id": "news--7649f96aa543",
+      "path": "docs/public/daily/2026-12-18/assets/news--7649f96aa543/preview.png"
+    }
+  ]
+}

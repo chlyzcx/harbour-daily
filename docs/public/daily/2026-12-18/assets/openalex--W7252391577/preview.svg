@@ -1,0 +1,72 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#042f2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#115e59;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#grad)"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.1">
+    <line x1="0" y1="75" x2="400" y2="75" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="0" y1="150" x2="400" y2="150" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="0" y1="225" x2="400" y2="225" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="100" y1="0" x2="100" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+  </g>
+
+  <!-- Waveform decoration (deterministic per title) -->
+  <g>
+  <polyline points="0,196.4 8,191.5 16,187.8 24,185.7 32,185.6 40,187.3 48,190.7 56,195.5 64,201.0 72,206.8 80,212.1 88,216.6 96,219.7 104,221.3 112,221.3 120,219.9 128,217.2 136,213.9 144,210.1 152,206.4 160,203.0 168,200.2 176,198.2 184,196.9 192,196.2 200,196.1 208,196.2 216,196.6 224,197.2 232,197.9 240,198.7 248,199.8 256,201.3 264,203.2 272,205.6 280,208.4 288,211.3 296,214.3 304,216.9 312,218.8 320,219.7 328,219.3 336,217.5 344,214.4 352,210.0 360,204.9 368,199.5 376,194.4 384,190.0 392,187.0 400,185.7" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.35"/>
+  <polyline points="0,246.2 8,244.6 16,242.8 24,241.1 32,239.6 40,238.3 48,237.1 56,235.8 64,234.2 72,232.2 80,229.5 88,226.4 96,222.8 104,219.1 112,215.8 120,213.2 128,211.8 136,211.9 144,213.7 152,217.4 160,222.5 168,228.9 176,235.8 184,242.6 192,248.6 200,253.3 208,256.2 216,256.9 224,255.5 232,252.2 240,247.4 248,241.6 256,235.4 264,229.5 272,224.4 280,220.4 288,217.8 296,216.5 304,216.5 312,217.4 320,218.9 328,220.7 336,222.4 344,224.0 352,225.4 360,226.6 368,227.9 376,229.3 384,231.2 392,233.7 400,236.7" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.22"/>
+  <polyline points="0,235.8 8,236.0 16,238.3 24,242.5 32,248.6 40,255.9 48,263.9 56,271.8 64,278.9 72,284.5 80,288.3 88,289.8 96,289.3 104,286.9 112,283.1 120,278.4 128,273.5 136,268.9 144,264.9 152,261.9 160,259.7 168,258.2 176,257.2 184,256.3 192,255.1 200,253.4 208,251.1 216,248.2 224,245.1 232,242.2 240,239.9 248,238.7 256,239.0 264,241.3 272,245.4 280,251.2 288,258.2 296,266.0 304,273.8 312,280.8 320,286.5 328,290.1 336,291.6 344,290.8 352,288.0 360,283.6 368,278.2 376,272.3 384,266.7 392,261.7 400,257.8" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.13"/>
+  </g>
+
+  <!-- Header -->
+  <text x="20" y="40" font-family="Inter, sans-serif" font-size="14" fill="#2dd4bf" font-weight="600">
+    UWA / 12-18
+  </text>
+
+  <!-- Keyword badge -->
+  <rect x="20" y="60" width="84" height="28" rx="14" fill="#2dd4bf" opacity="0.2"/>
+  <text x="30" y="79" font-family="Inter, sans-serif" font-size="13" fill="#2dd4bf" font-weight="500">
+    Research
+  </text>
+
+  <!-- Title -->
+  <foreignObject x="20" y="110" width="360" height="120">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="
+      font-family: Inter, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #e2e8f0;
+      line-height: 1.4;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+    ">
+      Análisis estático comparativo de servidores Model Context...
+    </div>
+  </foreignObject>
+
+  <!-- Author -->
+  <text x="20" y="250" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">
+    Juliana PAPUK
+  </text>
+
+  <!-- Footer -->
+  <text x="20" y="275" font-family="Inter, sans-serif" font-size="11" fill="#64748b">
+    Informes Científicos - Técnicos UNPA
+  </text>
+
+  <!-- Score badge -->
+  <circle cx="360" cy="40" r="24" fill="#2dd4bf" opacity="0.2"/>
+  <text x="360" y="46" font-family="Inter, sans-serif" font-size="14" fill="#2dd4bf" font-weight="700" text-anchor="middle">
+    56
+  </text>
+</svg>
