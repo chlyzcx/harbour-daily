@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-19",
+  "display_date": "2026-12-19",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7252632344",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-19/paper/01-pgfdet-native-polar-domain-geometric-fusion-for-un.md"
+    },
+    {
+      "candidate_id": "openalex--W7252673510",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-19/paper/02-smart-salmon-aquaculture-aiot-computer-vision-and-.md"
+    },
+    {
+      "candidate_id": "s2--e8b54c5a460538c4bdd6acc687a0b47edf61a00f",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-19/paper/03-an-adaptive-mimo-optical-multi-color-transceiver-f.md"
+    },
+    {
+      "candidate_id": "openalex--W7252678875",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-19/paper/04-deep-learning-aided-processing-for-pnc-enabled-mul.md"
+    },
+    {
+      "candidate_id": "openalex--W7252673989",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-19/paper/05-end-to-end-framework-based-on-time-domain-mixed-so.md"
+    },
+    {
+      "candidate_id": "openalex--W7252716025",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-19/paper/06-ais-y2k-moment.md"
+    },
+    {
+      "candidate_id": "openalex--W7220854926",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-19/paper/07-segmenting-submarine-boulders-with-random-forest-a.md"
+    },
+    {
+      "candidate_id": "openalex--W7252632595",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-19/paper/08-single-hydrophone-multi-vessel-tdoa-estimation-usi.md"
+    },
+    {
+      "candidate_id": "openalex--W7252740583",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-19/paper/09-curriculum-learning-based-deep-reinforcement-learn.md"
+    },
+    {
+      "candidate_id": "crossref--10.1117-12.3137474",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-19/paper/10-numerical-research-of-sea-surface-thermal-signatur.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7252632344",
+      "path": "docs/public/daily/2026-12-19/assets/openalex--W7252632344/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252673510",
+      "path": "docs/public/daily/2026-12-19/assets/openalex--W7252673510/preview.png"
+    },
+    {
+      "candidate_id": "s2--e8b54c5a460538c4bdd6acc687a0b47edf61a00f",
+      "path": "docs/public/daily/2026-12-19/assets/s2--e8b54c5a460538c4bdd6acc687a0b47edf61a00f/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7252678875",
+      "path": "docs/public/daily/2026-12-19/assets/openalex--W7252678875/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7252673989",
+      "path": "docs/public/daily/2026-12-19/assets/openalex--W7252673989/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7252716025",
+      "path": "docs/public/daily/2026-12-19/assets/openalex--W7252716025/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7220854926",
+      "path": "docs/public/daily/2026-12-19/assets/openalex--W7220854926/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252632595",
+      "path": "docs/public/daily/2026-12-19/assets/openalex--W7252632595/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252740583",
+      "path": "docs/public/daily/2026-12-19/assets/openalex--W7252740583/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1117-12.3137474",
+      "path": "docs/public/daily/2026-12-19/assets/crossref--10.1117-12.3137474/preview.svg"
+    }
+  ]
+}
