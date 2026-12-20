@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-20",
+  "display_date": "2026-12-20",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7252843125",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-20/paper/01-gtpu-net-a-geometry-aware-tri-branch-network-with-.md"
+    },
+    {
+      "candidate_id": "openalex--W7252676938",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-20/paper/02-tail-and-wing-use-during-prey-handling-in-insectiv.md"
+    },
+    {
+      "candidate_id": "openalex--W7252705837",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-20/paper/03-experimental-evaluation-of-narrowband-music-with-a.md"
+    },
+    {
+      "candidate_id": "openalex--W7252860328",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-20/paper/04-la-sanación-del-mundo-el-jubileo-el-mesías-y-el-ti.md"
+    },
+    {
+      "candidate_id": "openalex--W7252669445",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-20/paper/05-recovery-status-review-for-the-central-america-mex.md"
+    },
+    {
+      "candidate_id": "openalex--W7252687676",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-20/paper/06-an-optimized-ddpg-for-balanced-routing-in-underwat.md"
+    },
+    {
+      "candidate_id": "crossref--10.69882-adba.esa.2026076",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-20/paper/07-underwater-acoustics-in-lake-van-measurement-metho.md"
+    },
+    {
+      "candidate_id": "crossref--10.38124-ijisrt-26dec847",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-20/paper/08-wavesense-aqua-simulation-guided-design-and-labora.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse14242471",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-20/paper/09-fgd-yolo-a-feature-guided-and-direction-adaptive-n.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7252843125",
+      "path": "docs/public/daily/2026-12-20/assets/openalex--W7252843125/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252676938",
+      "path": "docs/public/daily/2026-12-20/assets/openalex--W7252676938/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252705837",
+      "path": "docs/public/daily/2026-12-20/assets/openalex--W7252705837/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252860328",
+      "path": "docs/public/daily/2026-12-20/assets/openalex--W7252860328/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7252669445",
+      "path": "docs/public/daily/2026-12-20/assets/openalex--W7252669445/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252687676",
+      "path": "docs/public/daily/2026-12-20/assets/openalex--W7252687676/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.69882-adba.esa.2026076",
+      "path": "docs/public/daily/2026-12-20/assets/crossref--10.69882-adba.esa.2026076/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.38124-ijisrt-26dec847",
+      "path": "docs/public/daily/2026-12-20/assets/crossref--10.38124-ijisrt-26dec847/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse14242471",
+      "path": "docs/public/daily/2026-12-20/assets/crossref--10.3390-jmse14242471/preview.png"
+    }
+  ]
+}
