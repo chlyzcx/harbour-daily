@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-21",
+  "display_date": "2026-12-21",
+  "articles": [
+    {
+      "candidate_id": "arxiv--2612.31029-1",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-21/paper/01-a-competitive-mean-absolute-error-does-not-demonst.md"
+    },
+    {
+      "candidate_id": "arxiv--2612.27137-1",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-21/paper/02-underwater-acoustic-reconfigurable-intelligent-sur.md"
+    },
+    {
+      "candidate_id": "arxiv--2612.24006-1",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-21/paper/03-delay-doppler-aware-latent-flow-matching-for-time-.md"
+    },
+    {
+      "candidate_id": "openalex--W7123358883",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-21/paper/04-rates-ripples-and-responsivity-the-geometry-of-ech.md"
+    },
+    {
+      "candidate_id": "openalex--W7253060186",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-21/paper/05-autocorrelation-domain-warping-for-single-hydropho.md"
+    },
+    {
+      "candidate_id": "openalex--W7252986871",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-21/paper/06-la-escala-secreta-del-gagaku-por-qué-la-música-más.md"
+    },
+    {
+      "candidate_id": "news--2b2480f5daac",
+      "category": "News",
+      "rank": 7,
+      "path": "docs/daily/2026-12-21/news/07-indian-navy-commissions-asw-shallow-water-craft-in.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.31029-1",
+      "path": "docs/public/daily/2026-12-21/assets/arxiv--2612.31029-1/preview.png"
+    },
+    {
+      "candidate_id": "arxiv--2612.27137-1",
+      "path": "docs/public/daily/2026-12-21/assets/arxiv--2612.27137-1/preview.png"
+    },
+    {
+      "candidate_id": "arxiv--2612.24006-1",
+      "path": "docs/public/daily/2026-12-21/assets/arxiv--2612.24006-1/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7123358883",
+      "path": "docs/public/daily/2026-12-21/assets/openalex--W7123358883/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7253060186",
+      "path": "docs/public/daily/2026-12-21/assets/openalex--W7253060186/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7252986871",
+      "path": "docs/public/daily/2026-12-21/assets/openalex--W7252986871/preview.svg"
+    },
+    {
+      "candidate_id": "news--2b2480f5daac",
+      "path": "docs/public/daily/2026-12-21/assets/news--2b2480f5daac/preview.png"
+    }
+  ]
+}
