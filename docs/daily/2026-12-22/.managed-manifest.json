@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-22",
+  "display_date": "2026-12-22",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7253507072",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-22/paper/01-peer-to-peer-group-data-exchange-protocol-for-area.md"
+    },
+    {
+      "candidate_id": "crossref--10.1038-s43247-026-04300-6",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-22/paper/02-long-term-marine-acoustic-and-seismic-monitoring-u.md"
+    },
+    {
+      "candidate_id": "crossref--10.1186-s13638-026-02719-1",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-22/paper/03-dcadnt-dynamic-topology-adaptive-data-collection-s.md"
+    },
+    {
+      "candidate_id": "crossref--10.22541-essoar.15014670-v1",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-22/paper/04-transformative-triumphs-and-technological-trials-t.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s44291-026-00337-1",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-22/paper/05-laser-diode-based-water-state-aware-multi-waveleng.md"
+    },
+    {
+      "candidate_id": "crossref--10.1007-978-3-032-48955-5_23",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-22/paper/06-supervised-contrastive-machine-unlearning-of-backg.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7253507072",
+      "path": "docs/public/daily/2026-12-22/assets/openalex--W7253507072/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1038-s43247-026-04300-6",
+      "path": "docs/public/daily/2026-12-22/assets/crossref--10.1038-s43247-026-04300-6/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1186-s13638-026-02719-1",
+      "path": "docs/public/daily/2026-12-22/assets/crossref--10.1186-s13638-026-02719-1/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.22541-essoar.15014670-v1",
+      "path": "docs/public/daily/2026-12-22/assets/crossref--10.22541-essoar.15014670-v1/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1007-s44291-026-00337-1",
+      "path": "docs/public/daily/2026-12-22/assets/crossref--10.1007-s44291-026-00337-1/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1007-978-3-032-48955-5_23",
+      "path": "docs/public/daily/2026-12-22/assets/crossref--10.1007-978-3-032-48955-5_23/preview.svg"
+    }
+  ]
+}
