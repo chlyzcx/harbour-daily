@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-23",
+  "display_date": "2026-12-23",
+  "articles": [
+    {
+      "candidate_id": "arxiv--2612.31263-1",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-23/paper/01-explainable-ml-driven-co-optimization-of-fractiona.md"
+    },
+    {
+      "candidate_id": "openalex--W7253204802",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-23/paper/02-efficient-node-deployment-and-distribution-techniq.md"
+    },
+    {
+      "candidate_id": "openalex--W7253825354",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-23/paper/03-radar-based-assessment-of-feeding-related-water-su.md"
+    },
+    {
+      "candidate_id": "openalex--W7253862335",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-23/paper/04-numerical-parametric-study-of-liquidsolid-coupled-.md"
+    },
+    {
+      "candidate_id": "crossref--10.33317-ssurj.730",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-23/paper/05-underwater-target-tracking-and-classification.md"
+    },
+    {
+      "candidate_id": "crossref--10.53660-acp26-0120-4507",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-23/paper/06-inteligência-artificial-e-aprendizado-profundo-na-.md"
+    },
+    {
+      "candidate_id": "crossref--10.7409-rabdim.026.019",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-23/paper/07-the-impact-of-debris-accumulation-on-the-safety-of.md"
+    },
+    {
+      "candidate_id": "news--42be2a830b5c",
+      "category": "News",
+      "rank": 8,
+      "path": "docs/daily/2026-12-23/news/08-vietnam-unveils-asw-corvette-and-naval-weapons-at-.md"
+    },
+    {
+      "candidate_id": "news--7dc5a1ce4874",
+      "category": "News",
+      "rank": 9,
+      "path": "docs/daily/2026-12-23/news/09-leidos-to-supply-more-than-40-sea-dart-uuvs-to-us-.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.31263-1",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.31263-1/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7253204802",
+      "path": "docs/public/daily/2026-12-23/assets/openalex--W7253204802/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7253825354",
+      "path": "docs/public/daily/2026-12-23/assets/openalex--W7253825354/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7253862335",
+      "path": "docs/public/daily/2026-12-23/assets/openalex--W7253862335/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.33317-ssurj.730",
+      "path": "docs/public/daily/2026-12-23/assets/crossref--10.33317-ssurj.730/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.53660-acp26-0120-4507",
+      "path": "docs/public/daily/2026-12-23/assets/crossref--10.53660-acp26-0120-4507/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.7409-rabdim.026.019",
+      "path": "docs/public/daily/2026-12-23/assets/crossref--10.7409-rabdim.026.019/preview.svg"
+    },
+    {
+      "candidate_id": "news--42be2a830b5c",
+      "path": "docs/public/daily/2026-12-23/assets/news--42be2a830b5c/preview.png"
+    },
+    {
+      "candidate_id": "news--7dc5a1ce4874",
+      "path": "docs/public/daily/2026-12-23/assets/news--7dc5a1ce4874/preview.png"
+    }
+  ]
+}
