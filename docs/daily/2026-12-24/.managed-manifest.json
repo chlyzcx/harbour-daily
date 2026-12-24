@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-24",
+  "display_date": "2026-12-24",
+  "articles": [
+    {
+      "candidate_id": "s2--21f317a831f95edb6ad731012f687901665c5503",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-24/paper/01-a-low-cost-satellite-linked-acoustic-buoy-for-near.md"
+    },
+    {
+      "candidate_id": "openalex--W7254007557",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-24/paper/02-dependence-of-large-ripple-wavelength-on-waves-cur.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse0004723710",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-24/paper/03-a-robust-neurodynamics-algorithm-with-bias-awarene.md"
+    },
+    {
+      "candidate_id": "crossref--10.21203-rs.3.rs-12122638-v1",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-24/paper/04-life-in-the-afterlife-genome-resolved-insights-of-.md"
+    },
+    {
+      "candidate_id": "crossref--10.1080-13506285.2026.2781927",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-24/paper/05-noise-and-target-prevalence-effects-in-a-visual-se.md"
+    },
+    {
+      "candidate_id": "openalex--W7253906940",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-24/paper/06-kea-parrots-and-bottlenose-dolphins-show-contextua.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "s2--21f317a831f95edb6ad731012f687901665c5503",
+      "path": "docs/public/daily/2026-12-24/assets/s2--21f317a831f95edb6ad731012f687901665c5503/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254007557",
+      "path": "docs/public/daily/2026-12-24/assets/openalex--W7254007557/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse0004723710",
+      "path": "docs/public/daily/2026-12-24/assets/crossref--10.3390-jmse0004723710/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.21203-rs.3.rs-12122638-v1",
+      "path": "docs/public/daily/2026-12-24/assets/crossref--10.21203-rs.3.rs-12122638-v1/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1080-13506285.2026.2781927",
+      "path": "docs/public/daily/2026-12-24/assets/crossref--10.1080-13506285.2026.2781927/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7253906940",
+      "path": "docs/public/daily/2026-12-24/assets/openalex--W7253906940/preview.svg"
+    }
+  ]
+}
