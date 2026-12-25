@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-25",
+  "display_date": "2026-12-25",
+  "articles": [
+    {
+      "candidate_id": "crossref--10.33503-ebio.v11i02.3229",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-25/paper/01-comparative-acoustic-responses-in-amaranthus-trico.md"
+    },
+    {
+      "candidate_id": "crossref--10.1088-2631-8695-aed330",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-25/paper/02-joint-adaptive-sparse-channel-estimation-and-ew-rr.md"
+    },
+    {
+      "candidate_id": "crossref--10.21203-rs.3.rs-11369266-v1",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-25/paper/03-stand-structure-matters-more-than-landscape-config.md"
+    },
+    {
+      "candidate_id": "crossref--10.1111-mms.70325",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-25/paper/04-species-distribution-model-of-pygmy-blue-whales-in.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse0004763740",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-25/paper/05-cfd-based-surrogates-for-near-free-surface-loads-o.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse0004768778",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-25/paper/06-error-modelling-calibration-and-field-evaluation-o.md"
+    },
+    {
+      "candidate_id": "news--18f9d89a0bdc",
+      "category": "News",
+      "rank": 7,
+      "path": "docs/daily/2026-12-25/news/07-sector88-introduces-mission-intelligence-technolog.md"
+    },
+    {
+      "candidate_id": "news--2209ab9346da",
+      "category": "News",
+      "rank": 8,
+      "path": "docs/daily/2026-12-25/news/08-从全国首创到全国首个哈工程水声工程专业通过工程教育专业认证.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "crossref--10.33503-ebio.v11i02.3229",
+      "path": "docs/public/daily/2026-12-25/assets/crossref--10.33503-ebio.v11i02.3229/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1088-2631-8695-aed330",
+      "path": "docs/public/daily/2026-12-25/assets/crossref--10.1088-2631-8695-aed330/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.21203-rs.3.rs-11369266-v1",
+      "path": "docs/public/daily/2026-12-25/assets/crossref--10.21203-rs.3.rs-11369266-v1/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1111-mms.70325",
+      "path": "docs/public/daily/2026-12-25/assets/crossref--10.1111-mms.70325/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse0004763740",
+      "path": "docs/public/daily/2026-12-25/assets/crossref--10.3390-jmse0004763740/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.3390-jmse0004768778",
+      "path": "docs/public/daily/2026-12-25/assets/crossref--10.3390-jmse0004768778/preview.png"
+    },
+    {
+      "candidate_id": "news--18f9d89a0bdc",
+      "path": "docs/public/daily/2026-12-25/assets/news--18f9d89a0bdc/preview.png"
+    },
+    {
+      "candidate_id": "news--2209ab9346da",
+      "path": "docs/public/daily/2026-12-25/assets/news--2209ab9346da/preview.svg"
+    }
+  ]
+}
