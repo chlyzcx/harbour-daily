@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-26",
+  "display_date": "2026-12-26",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7253834361",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-26/paper/01-baliqlarni-meyorli-oziqlantirishning-akustik-boshq.md"
+    },
+    {
+      "candidate_id": "openalex--W7254205223",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-26/paper/02-methane-ebullition-from-inland-waters-a-conceptual.md"
+    },
+    {
+      "candidate_id": "openalex--W7254206521",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-26/paper/03-integrated-lidar-hydrographic-point-cloud-fusion-f.md"
+    },
+    {
+      "candidate_id": "openalex--W7254218913",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-26/paper/04-outlier-rejection-for-3d-imaging-sonar-via-isotoni.md"
+    },
+    {
+      "candidate_id": "openalex--W7254219193",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-26/paper/05-dive-a-differentiable-digital-twin-for-integrated-.md"
+    },
+    {
+      "candidate_id": "openalex--W7254255721",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-26/paper/06-sistemas-de-radar-e-monitoramento-eletrônico-no-co.md"
+    },
+    {
+      "candidate_id": "openalex--W7254204499",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-26/paper/07-metasurface-based-on-a-bimode-extremal-metamateria.md"
+    },
+    {
+      "candidate_id": "openalex--W7160185759",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-26/paper/08-from-birdsong-to-rumbles-classifying-elephant-call.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7253834361",
+      "path": "docs/public/daily/2026-12-26/assets/openalex--W7253834361/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254205223",
+      "path": "docs/public/daily/2026-12-26/assets/openalex--W7254205223/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7254206521",
+      "path": "docs/public/daily/2026-12-26/assets/openalex--W7254206521/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254218913",
+      "path": "docs/public/daily/2026-12-26/assets/openalex--W7254218913/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254219193",
+      "path": "docs/public/daily/2026-12-26/assets/openalex--W7254219193/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254255721",
+      "path": "docs/public/daily/2026-12-26/assets/openalex--W7254255721/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7254204499",
+      "path": "docs/public/daily/2026-12-26/assets/openalex--W7254204499/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7160185759",
+      "path": "docs/public/daily/2026-12-26/assets/openalex--W7160185759/preview.png"
+    }
+  ]
+}
