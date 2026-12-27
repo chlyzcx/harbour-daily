@@ -1,0 +1,72 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#042f2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#115e59;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#grad)"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.1">
+    <line x1="0" y1="75" x2="400" y2="75" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="0" y1="150" x2="400" y2="150" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="0" y1="225" x2="400" y2="225" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="100" y1="0" x2="100" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="300" stroke="#2dd4bf" stroke-width="1"/>
+  </g>
+
+  <!-- Waveform decoration (deterministic per title) -->
+  <g>
+  <polyline points="0,204.9 8,209.8 16,214.7 24,219.1 32,222.4 40,224.2 48,224.5 56,223.0 64,220.0 72,215.8 80,210.8 88,205.6 96,200.5 104,196.2 112,192.9 120,190.8 128,190.1 136,190.5 144,192.0 152,194.0 160,196.5 168,198.9 176,201.1 184,203.0 192,204.6 200,205.9 208,207.0 216,208.1 224,209.3 232,210.8 240,212.5 248,214.4 256,216.1 264,217.5 272,218.2 280,218.1 288,216.8 296,214.4 304,210.8 312,206.4 320,201.5 328,196.5 336,192.0 344,188.4 352,186.1 360,185.4 368,186.4 376,189.0 384,192.9 392,197.8 400,203.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.35"/>
+  <polyline points="0,214.1 8,215.0 16,216.7 24,218.8 32,221.0 40,222.8 48,224.2 56,225.2 64,225.9 72,226.5 80,227.4 88,228.7 96,230.8 104,233.8 112,237.4 120,241.6 128,245.9 136,250.0 144,253.2 152,255.1 160,255.4 168,253.9 176,250.6 184,245.8 192,239.9 200,233.4 208,227.0 216,221.1 224,216.4 232,213.2 240,211.6 248,211.5 256,212.9 264,215.2 272,218.2 280,221.3 288,224.1 296,226.5 304,228.3 312,229.6 320,230.6 328,231.5 336,232.6 344,234.1 352,236.3 360,239.1 368,242.4 376,245.9 384,249.2 392,251.8 400,253.4" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.22"/>
+  <polyline points="0,282.6 8,285.4 16,287.3 24,287.7 32,286.3 40,283.1 48,278.1 56,271.8 64,264.7 72,257.3 80,250.5 88,244.7 96,240.4 104,238.0 112,237.3 120,238.2 128,240.3 136,243.2 144,246.2 152,248.9 160,251.1 168,252.4 176,253.0 184,253.1 192,253.1 200,253.3 208,254.3 216,256.3 224,259.6 232,264.1 240,269.5 248,275.4 256,281.2 264,286.4 272,290.3 280,292.4 288,292.6 296,290.6 304,286.9 312,281.7 320,275.5 328,269.1 336,263.1 344,258.0 352,254.0 360,251.4 368,250.1 376,249.7 384,250.0 392,250.4 400,250.6" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.13"/>
+  </g>
+
+  <!-- Header -->
+  <text x="20" y="40" font-family="Inter, sans-serif" font-size="14" fill="#2dd4bf" font-weight="600">
+    UWA / 12-27
+  </text>
+
+  <!-- Keyword badge -->
+  <rect x="20" y="60" width="84" height="28" rx="14" fill="#2dd4bf" opacity="0.2"/>
+  <text x="30" y="79" font-family="Inter, sans-serif" font-size="13" fill="#2dd4bf" font-weight="500">
+    Research
+  </text>
+
+  <!-- Title -->
+  <foreignObject x="20" y="110" width="360" height="120">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="
+      font-family: Inter, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #e2e8f0;
+      line-height: 1.4;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+    ">
+      Assesment dan Kajian Kelayakan Sandar Struktur Dermaga Pe...
+    </div>
+  </foreignObject>
+
+  <!-- Author -->
+  <text x="20" y="250" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">
+    Muhammad Chusaeni
+  </text>
+
+  <!-- Footer -->
+  <text x="20" y="275" font-family="Inter, sans-serif" font-size="11" fill="#64748b">
+    Jurnal Prima Manajemen
+  </text>
+
+  <!-- Score badge -->
+  <circle cx="360" cy="40" r="24" fill="#2dd4bf" opacity="0.2"/>
+  <text x="360" y="46" font-family="Inter, sans-serif" font-size="14" fill="#2dd4bf" font-weight="700" text-anchor="middle">
+    56
+  </text>
+</svg>

@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-27",
+  "display_date": "2026-12-27",
+  "articles": [
+    {
+      "candidate_id": "s2--c3b2973bceb542a3384bcde167fe7672a93b27ea",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-27/paper/01-lifi-underwater-communication-system-using-arduino.md"
+    },
+    {
+      "candidate_id": "s2--712696bb4f5b138d333828bc46fb85853d832144",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-27/paper/02-a-novel-integrated-underwater-communication-and-po.md"
+    },
+    {
+      "candidate_id": "openalex--W7254670386",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-27/paper/03-soft-multilayer-liquid-metal-electronics-through-m.md"
+    },
+    {
+      "candidate_id": "openalex--W7254710259",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-27/paper/04-hydroacoustic-waveguide-as-a-component-of-the-sens.md"
+    },
+    {
+      "candidate_id": "openalex--W7254747370",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-27/paper/05-assesment-dan-kajian-kelayakan-sandar-struktur-der.md"
+    },
+    {
+      "candidate_id": "openalex--W7254346421",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-27/paper/06-sound-velocity-profile-spatiotemporal-inversion-ba.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "s2--c3b2973bceb542a3384bcde167fe7672a93b27ea",
+      "path": "docs/public/daily/2026-12-27/assets/s2--c3b2973bceb542a3384bcde167fe7672a93b27ea/preview.png"
+    },
+    {
+      "candidate_id": "s2--712696bb4f5b138d333828bc46fb85853d832144",
+      "path": "docs/public/daily/2026-12-27/assets/s2--712696bb4f5b138d333828bc46fb85853d832144/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7254670386",
+      "path": "docs/public/daily/2026-12-27/assets/openalex--W7254670386/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7254710259",
+      "path": "docs/public/daily/2026-12-27/assets/openalex--W7254710259/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254747370",
+      "path": "docs/public/daily/2026-12-27/assets/openalex--W7254747370/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7254346421",
+      "path": "docs/public/daily/2026-12-27/assets/openalex--W7254346421/preview.png"
+    }
+  ]
+}
