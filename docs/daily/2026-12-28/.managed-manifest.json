@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-28",
+  "display_date": "2026-12-28",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7254787950",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-28/paper/01-reliable-end-to-end-segmented-transport-protocol-f.md"
+    },
+    {
+      "candidate_id": "openalex--W7254793388",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-28/paper/02-চরযপদর-চরচর-মধয-দয-বলদশর-সসকত-আরও-সমদধ-হত-পর--bang.md"
+    },
+    {
+      "candidate_id": "openalex--W7254472753",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-28/paper/03-a-geometrically-consistent-matching-framework-for-.md"
+    },
+    {
+      "candidate_id": "crossref--10.1117-1.oe.65.12.128105",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-28/paper/04-high-speed-multi-user-underwater-optical-wireless-.md"
+    },
+    {
+      "candidate_id": "crossref--10.54939-1859-1043.j.mst.116.2026.49-56",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-28/paper/05-underwater-mine-localization-using-sequential-sona.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-s0004748703",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-28/paper/06-influence-of-sonar-scan-sector-width-selection-on-.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7254787950",
+      "path": "docs/public/daily/2026-12-28/assets/openalex--W7254787950/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254793388",
+      "path": "docs/public/daily/2026-12-28/assets/openalex--W7254793388/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254472753",
+      "path": "docs/public/daily/2026-12-28/assets/openalex--W7254472753/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1117-1.oe.65.12.128105",
+      "path": "docs/public/daily/2026-12-28/assets/crossref--10.1117-1.oe.65.12.128105/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.54939-1859-1043.j.mst.116.2026.49-56",
+      "path": "docs/public/daily/2026-12-28/assets/crossref--10.54939-1859-1043.j.mst.116.2026.49-56/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.3390-s0004748703",
+      "path": "docs/public/daily/2026-12-28/assets/crossref--10.3390-s0004748703/preview.png"
+    }
+  ]
+}

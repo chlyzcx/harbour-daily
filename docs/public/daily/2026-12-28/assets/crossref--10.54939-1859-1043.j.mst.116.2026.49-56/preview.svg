@@ -1,0 +1,72 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#431407;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9a3412;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#grad)"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.1">
+    <line x1="0" y1="75" x2="400" y2="75" stroke="#fb923c" stroke-width="1"/>
+    <line x1="0" y1="150" x2="400" y2="150" stroke="#fb923c" stroke-width="1"/>
+    <line x1="0" y1="225" x2="400" y2="225" stroke="#fb923c" stroke-width="1"/>
+    <line x1="100" y1="0" x2="100" y2="300" stroke="#fb923c" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="300" stroke="#fb923c" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="300" stroke="#fb923c" stroke-width="1"/>
+  </g>
+
+  <!-- Waveform decoration (deterministic per title) -->
+  <g>
+  <polyline points="0,196.9 8,196.6 16,195.9 24,195.2 32,194.4 40,194.0 48,194.1 56,195.1 64,197.0 72,199.9 80,203.7 88,208.0 96,212.5 104,216.9 112,220.6 120,223.2 128,224.5 136,224.3 144,222.7 152,219.8 160,215.9 168,211.5 176,207.0 184,202.8 192,199.3 200,196.7 208,195.0 216,194.3 224,194.3 232,194.8 240,195.5 248,196.2 256,196.7 264,196.9 272,196.8 280,196.7 288,196.6 296,197.0 304,197.9 312,199.6 320,202.1 328,205.4 336,209.2 344,213.3 352,217.3 360,220.7 368,223.1 376,224.3 384,224.0 392,222.3 400,219.2" fill="none" stroke="#fb923c" stroke-width="1.5" opacity="0.35"/>
+  <polyline points="0,255.6 8,252.7 16,247.3 24,240.7 32,234.4 40,229.7 48,227.3 56,227.0 64,228.0 72,228.9 80,228.6 88,226.2 96,221.9 104,216.5 112,211.3 120,207.7 128,206.9 136,209.1 144,213.7 152,219.5 160,225.0 168,229.1 176,230.9 184,230.9 192,229.9 200,229.2 208,230.1 216,233.1 224,238.3 232,244.6 240,250.7 248,255.0 256,256.6 264,255.3 272,251.6 280,246.8 288,242.2 296,239.2 304,238.1 312,238.8 320,240.1 328,240.9 336,239.8 344,236.3 352,230.6 360,223.7 368,217.0 376,212.0 384,209.7 392,210.2 400,213.0" fill="none" stroke="#fb923c" stroke-width="1.5" opacity="0.22"/>
+  <polyline points="0,260.4 8,260.2 16,258.4 24,256.6 32,256.4 40,258.9 48,264.3 56,271.6 64,279.3 72,285.6 80,289.0 88,289.1 96,286.3 104,282.0 112,277.7 120,275.2 128,275.1 136,277.4 144,280.8 152,283.9 160,284.8 168,282.6 176,277.3 184,269.8 192,261.6 200,254.6 208,250.2 216,248.8 224,249.9 232,252.3 240,254.1 248,254.1 256,251.4 264,246.4 272,240.3 280,234.8 288,231.6 296,231.8 304,235.2 312,241.1 320,247.7 328,253.3 336,256.6 344,257.2 352,255.8 360,253.6 368,252.5 376,253.7 384,257.9 392,264.7 400,272.6" fill="none" stroke="#fb923c" stroke-width="1.5" opacity="0.13"/>
+  </g>
+
+  <!-- Header -->
+  <text x="20" y="40" font-family="Inter, sans-serif" font-size="14" fill="#fb923c" font-weight="600">
+    UWA / 12-28
+  </text>
+
+  <!-- Keyword badge -->
+  <rect x="20" y="60" width="116" height="28" rx="14" fill="#fb923c" opacity="0.2"/>
+  <text x="30" y="79" font-family="Inter, sans-serif" font-size="13" fill="#fb923c" font-weight="500">
+    localization
+  </text>
+
+  <!-- Title -->
+  <foreignObject x="20" y="110" width="360" height="120">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="
+      font-family: Inter, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: #e2e8f0;
+      line-height: 1.4;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+    ">
+      Underwater mine localization using sequential sonar measu...
+    </div>
+  </foreignObject>
+
+  <!-- Author -->
+  <text x="20" y="250" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">
+    Hoang Manh Tuong
+  </text>
+
+  <!-- Footer -->
+  <text x="20" y="275" font-family="Inter, sans-serif" font-size="11" fill="#64748b">
+    Journal of Military Science and Technology
+  </text>
+
+  <!-- Score badge -->
+  <circle cx="360" cy="40" r="24" fill="#fb923c" opacity="0.2"/>
+  <text x="360" y="46" font-family="Inter, sans-serif" font-size="14" fill="#fb923c" font-weight="700" text-anchor="middle">
+    55
+  </text>
+</svg>
