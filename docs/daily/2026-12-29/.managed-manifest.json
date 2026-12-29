@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-29",
+  "display_date": "2026-12-29",
+  "articles": [
+    {
+      "candidate_id": "crossref--10.26599-air.2026.9150016",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-29/paper/01-underwater-monocular-depth-estimation-a-survey-of-.md"
+    },
+    {
+      "candidate_id": "crossref--10.3390-s0004716760",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-29/paper/02-acsf-a-guided-filtering-based-framework-for-underw.md"
+    },
+    {
+      "candidate_id": "crossref--10.54254-2755-2721-2027.40627",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-29/paper/03-selecting-scattering-and-turbulence-channel-models.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "crossref--10.26599-air.2026.9150016",
+      "path": "docs/public/daily/2026-12-29/assets/crossref--10.26599-air.2026.9150016/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.3390-s0004716760",
+      "path": "docs/public/daily/2026-12-29/assets/crossref--10.3390-s0004716760/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.54254-2755-2721-2027.40627",
+      "path": "docs/public/daily/2026-12-29/assets/crossref--10.54254-2755-2721-2027.40627/preview.svg"
+    }
+  ]
+}
