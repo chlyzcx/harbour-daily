@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-30",
+  "display_date": "2026-12-30",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7242412023",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-30/paper/01-network-level-performance-analysis-of-photovoltaic.md"
+    },
+    {
+      "candidate_id": "openalex--W7249483520",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-30/paper/02-energy-aware-stochastic-network-calculus-for-susta.md"
+    },
+    {
+      "candidate_id": "openalex--W7254894395",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-30/paper/03-a-multi-material-integrated-underwater-acoustic-me.md"
+    },
+    {
+      "candidate_id": "openalex--W7254901005",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-30/paper/04-channel-goal-decoupled-multi-task-reinforcement-le.md"
+    },
+    {
+      "candidate_id": "openalex--W7254878451",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-30/paper/05-stochastic-integral-approximation-of-the-solution-.md"
+    },
+    {
+      "candidate_id": "openalex--W7254884267",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-30/paper/06-nonlinear-model-predictive-control-of-auv-for-offs.md"
+    },
+    {
+      "candidate_id": "openalex--W7254889428",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-30/paper/07-seasonal-snow-accumulation-around-arctic-pressure-.md"
+    },
+    {
+      "candidate_id": "crossref--10.1038-s41597-026-08847-z",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-30/paper/08-rgbs2k-a-rgb-sonar-dataset-for-underwater-scenes-s.md"
+    },
+    {
+      "candidate_id": "crossref--10.1038-s41597-026-08345-2",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-30/paper/09-srad-a-multibeam-acoustic-dataset-for-submerged-re.md"
+    },
+    {
+      "candidate_id": "crossref--10.1038-s41597-026-09077-z",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-30/paper/10-an-ais-auto-labeled-vessel-type-underwater-acousti.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7242412023",
+      "path": "docs/public/daily/2026-12-30/assets/openalex--W7242412023/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7249483520",
+      "path": "docs/public/daily/2026-12-30/assets/openalex--W7249483520/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254894395",
+      "path": "docs/public/daily/2026-12-30/assets/openalex--W7254894395/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254901005",
+      "path": "docs/public/daily/2026-12-30/assets/openalex--W7254901005/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254878451",
+      "path": "docs/public/daily/2026-12-30/assets/openalex--W7254878451/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254884267",
+      "path": "docs/public/daily/2026-12-30/assets/openalex--W7254884267/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7254889428",
+      "path": "docs/public/daily/2026-12-30/assets/openalex--W7254889428/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1038-s41597-026-08847-z",
+      "path": "docs/public/daily/2026-12-30/assets/crossref--10.1038-s41597-026-08847-z/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1038-s41597-026-08345-2",
+      "path": "docs/public/daily/2026-12-30/assets/crossref--10.1038-s41597-026-08345-2/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1038-s41597-026-09077-z",
+      "path": "docs/public/daily/2026-12-30/assets/crossref--10.1038-s41597-026-09077-z/preview.png"
+    }
+  ]
+}
