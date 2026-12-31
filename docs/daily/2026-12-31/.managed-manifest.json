@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2026-12-31",
+  "display_date": "2026-12-31",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7225899943",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2026-12-31/paper/01-auv-target-perception-in-forward-looking-sonar-ima.md"
+    },
+    {
+      "candidate_id": "openalex--W7255100564",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2026-12-31/paper/02-geophysics-based-techniques-and-satellite-image-pr.md"
+    },
+    {
+      "candidate_id": "openalex--W7255074740",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2026-12-31/paper/03-direct-sequence-spread-spectrum-with-passband-matc.md"
+    },
+    {
+      "candidate_id": "crossref--10.7840-kics.2026.51.12.2286",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2026-12-31/paper/04-recurrent-neural-networks-and-offline-reinforcemen.md"
+    },
+    {
+      "candidate_id": "crossref--10.3795-ksme-a.2026.50.12.981",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2026-12-31/paper/05-development-of-hybrid-power-source-model-for-hils-.md"
+    },
+    {
+      "candidate_id": "crossref--10.1515-joc-2026-0602",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2026-12-31/paper/06-performance-analysis-of-ris-assisted-incremental-r.md"
+    },
+    {
+      "candidate_id": "crossref--10.5302-j.icros.2026.26.0209",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2026-12-31/paper/07-analysis-of-initial-roll-recoverability-of-an-unde.md"
+    },
+    {
+      "candidate_id": "crossref--10.1515-joc-2026-0497",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2026-12-31/paper/08-ai-enabled-framework-for-channel-modeling-and-nois.md"
+    },
+    {
+      "candidate_id": "crossref--10.26748-ksoe.2026.063",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2026-12-31/paper/09-three-dimensional-continuous-trajectory-generation.md"
+    },
+    {
+      "candidate_id": "crossref--10.22146-jgise.105538",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2026-12-31/paper/10-evaluasi-metode-segmentasi-machine-learning-untuk-.md"
+    },
+    {
+      "candidate_id": "news--beeaf369bb2d",
+      "category": "News",
+      "rank": 11,
+      "path": "docs/daily/2026-12-31/news/11-us-navy-eyes-silent-anvil-for-airborne-stand-off-a.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7225899943",
+      "path": "docs/public/daily/2026-12-31/assets/openalex--W7225899943/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7255100564",
+      "path": "docs/public/daily/2026-12-31/assets/openalex--W7255100564/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7255074740",
+      "path": "docs/public/daily/2026-12-31/assets/openalex--W7255074740/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.7840-kics.2026.51.12.2286",
+      "path": "docs/public/daily/2026-12-31/assets/crossref--10.7840-kics.2026.51.12.2286/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.3795-ksme-a.2026.50.12.981",
+      "path": "docs/public/daily/2026-12-31/assets/crossref--10.3795-ksme-a.2026.50.12.981/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1515-joc-2026-0602",
+      "path": "docs/public/daily/2026-12-31/assets/crossref--10.1515-joc-2026-0602/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.5302-j.icros.2026.26.0209",
+      "path": "docs/public/daily/2026-12-31/assets/crossref--10.5302-j.icros.2026.26.0209/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1515-joc-2026-0497",
+      "path": "docs/public/daily/2026-12-31/assets/crossref--10.1515-joc-2026-0497/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.26748-ksoe.2026.063",
+      "path": "docs/public/daily/2026-12-31/assets/crossref--10.26748-ksoe.2026.063/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.22146-jgise.105538",
+      "path": "docs/public/daily/2026-12-31/assets/crossref--10.22146-jgise.105538/preview.svg"
+    },
+    {
+      "candidate_id": "news--beeaf369bb2d",
+      "path": "docs/public/daily/2026-12-31/assets/news--beeaf369bb2d/preview.png"
+    }
+  ]
+}
