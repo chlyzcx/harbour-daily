@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2027-01-01",
+  "display_date": "2027-01-01",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7255270114",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2027-01-01/paper/01-environment-aware-opportunistic-routing-with-q-lea.md"
+    },
+    {
+      "candidate_id": "openalex--W7255214813",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2027-01-01/paper/02-soundscape-characterization-and-candidate-acoustic.md"
+    },
+    {
+      "candidate_id": "openalex--W7255259024",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2027-01-01/paper/03-tics-mac-receiver-side-interval-aware-mac-for-unde.md"
+    },
+    {
+      "candidate_id": "openalex--W7255269474",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2027-01-01/paper/04-spectral-guided-multi-frequency-band-deep-network-.md"
+    },
+    {
+      "candidate_id": "openalex--W7255197157",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2027-01-01/paper/05-diffraction-of-torsional-elastic-waves-by-a-thin-s.md"
+    },
+    {
+      "candidate_id": "openalex--W7255200977",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2027-01-01/paper/06-analysis-of-modern-marine-construction-machinery-f.md"
+    },
+    {
+      "candidate_id": "openalex--W7255234264",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2027-01-01/paper/07-comparison-of-cryo2ice-sea-ice-freeboard-draft-and.md"
+    },
+    {
+      "candidate_id": "openalex--W7255243043",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2027-01-01/paper/08-a-ukf-dlite-ddpg-framework-for-intelligent-obstacl.md"
+    },
+    {
+      "candidate_id": "openalex--W7255268225",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2027-01-01/paper/09-interference-fade-suppression-in-φ-otdr-system-bas.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.conengprac.2026.107258",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2027-01-01/paper/10-direct-propeller-speed-tube-model-predictive-contr.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7255270114",
+      "path": "docs/public/daily/2027-01-01/assets/openalex--W7255270114/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7255214813",
+      "path": "docs/public/daily/2027-01-01/assets/openalex--W7255214813/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7255259024",
+      "path": "docs/public/daily/2027-01-01/assets/openalex--W7255259024/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7255269474",
+      "path": "docs/public/daily/2027-01-01/assets/openalex--W7255269474/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7255197157",
+      "path": "docs/public/daily/2027-01-01/assets/openalex--W7255197157/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7255200977",
+      "path": "docs/public/daily/2027-01-01/assets/openalex--W7255200977/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7255234264",
+      "path": "docs/public/daily/2027-01-01/assets/openalex--W7255234264/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7255243043",
+      "path": "docs/public/daily/2027-01-01/assets/openalex--W7255243043/preview.png"
+    },
+    {
+      "candidate_id": "openalex--W7255268225",
+      "path": "docs/public/daily/2027-01-01/assets/openalex--W7255268225/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.conengprac.2026.107258",
+      "path": "docs/public/daily/2027-01-01/assets/crossref--10.1016-j.conengprac.2026.107258/preview.png"
+    }
+  ]
+}
