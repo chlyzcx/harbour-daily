@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "cycle_id": "daily-2027-01-02",
+  "display_date": "2027-01-02",
+  "articles": [
+    {
+      "candidate_id": "openalex--W7255436300",
+      "category": "Paper",
+      "rank": 1,
+      "path": "docs/daily/2027-01-02/paper/01-poisson-pulse-network-a-multi-user-poisson-channel.md"
+    },
+    {
+      "candidate_id": "s2--6722bde176ba954ba0a34e7429dc573b0a29b6af",
+      "category": "Paper",
+      "rank": 2,
+      "path": "docs/daily/2027-01-02/paper/02-demonstrating-the-feasibility-of-a-mirror-ocean-ac.md"
+    },
+    {
+      "candidate_id": "openalex--W7255429096",
+      "category": "Paper",
+      "rank": 3,
+      "path": "docs/daily/2027-01-02/paper/03-small-target-detection-in-sonar-images-based-on-li.md"
+    },
+    {
+      "candidate_id": "crossref--10.55708-js0601002",
+      "category": "Paper",
+      "rank": 4,
+      "path": "docs/daily/2027-01-02/paper/04-acoustic-data-classification-via-listen-think-unde.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.oceaneng.2026.129048",
+      "category": "Paper",
+      "rank": 5,
+      "path": "docs/daily/2027-01-02/paper/05-structure-informed-deep-koopman-identification-of-.md"
+    },
+    {
+      "candidate_id": "crossref--10.1109-jstars.2026.3767108",
+      "category": "Paper",
+      "rank": 6,
+      "path": "docs/daily/2027-01-02/paper/06-seamless-bathymetry-mapping-in-turbid-nearshore-wa.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.oceaneng.2026.129277",
+      "category": "Paper",
+      "rank": 7,
+      "path": "docs/daily/2027-01-02/paper/07-state-dependent-coverage-optimization-for-lost-aut.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.engappai.2026.116685",
+      "category": "Paper",
+      "rank": 8,
+      "path": "docs/daily/2027-01-02/paper/08-statistics-guided-two-stage-long-tailed-sonar-imag.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.aei.2026.105485",
+      "category": "Paper",
+      "rank": 9,
+      "path": "docs/daily/2027-01-02/paper/09-statistical-dynamic-selective-feature-pyramid-netw.md"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.oceaneng.2026.129521",
+      "category": "Paper",
+      "rank": 10,
+      "path": "docs/daily/2027-01-02/paper/10-autonomous-remotely-operated-vehicle-based-pipelin.md"
+    }
+  ],
+  "assets": [
+    {
+      "candidate_id": "openalex--W7255436300",
+      "path": "docs/public/daily/2027-01-02/assets/openalex--W7255436300/preview.png"
+    },
+    {
+      "candidate_id": "s2--6722bde176ba954ba0a34e7429dc573b0a29b6af",
+      "path": "docs/public/daily/2027-01-02/assets/s2--6722bde176ba954ba0a34e7429dc573b0a29b6af/preview.svg"
+    },
+    {
+      "candidate_id": "openalex--W7255429096",
+      "path": "docs/public/daily/2027-01-02/assets/openalex--W7255429096/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.55708-js0601002",
+      "path": "docs/public/daily/2027-01-02/assets/crossref--10.55708-js0601002/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.oceaneng.2026.129048",
+      "path": "docs/public/daily/2027-01-02/assets/crossref--10.1016-j.oceaneng.2026.129048/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1109-jstars.2026.3767108",
+      "path": "docs/public/daily/2027-01-02/assets/crossref--10.1109-jstars.2026.3767108/preview.svg"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.oceaneng.2026.129277",
+      "path": "docs/public/daily/2027-01-02/assets/crossref--10.1016-j.oceaneng.2026.129277/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.engappai.2026.116685",
+      "path": "docs/public/daily/2027-01-02/assets/crossref--10.1016-j.engappai.2026.116685/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.aei.2026.105485",
+      "path": "docs/public/daily/2027-01-02/assets/crossref--10.1016-j.aei.2026.105485/preview.png"
+    },
+    {
+      "candidate_id": "crossref--10.1016-j.oceaneng.2026.129521",
+      "path": "docs/public/daily/2027-01-02/assets/crossref--10.1016-j.oceaneng.2026.129521/preview.png"
+    }
+  ]
+}
